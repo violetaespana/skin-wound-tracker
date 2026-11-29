@@ -233,4 +233,4 @@ dataset_segmentation
 *.pth
 *.ckpt
 *.onnx
-
+annotations_coco/_cache_*.json
