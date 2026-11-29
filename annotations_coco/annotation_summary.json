@@ -19,119 +19,95 @@
   ],
   "splits": {
     "train": {
-      "images_total": 1507,
-      "wound_images": 1157,
-      "normal_skin_images": 350,
-      "annotations_total": 1471,
+      "images_total": 781,
+      "wound_images": 526,
+      "normal_skin_images": 255,
+      "annotations_total": 591,
       "images_per_class": {
-        "diabetic_foot_ulcer": 345,
-        "pressure_ulcer": 216,
-        "venous_ulcer": 262,
-        "surgical_wound": 334,
-        "normal_skin": 350
+        "diabetic_foot_ulcer": 234,
+        "pressure_ulcer": 108,
+        "venous_ulcer": 104,
+        "surgical_wound": 80,
+        "normal_skin": 255
       },
       "objects_per_class": {
-        "diabetic_foot_ulcer": 452,
-        "pressure_ulcer": 272,
-        "venous_ulcer": 324,
-        "surgical_wound": 423
+        "diabetic_foot_ulcer": 284,
+        "pressure_ulcer": 117,
+        "venous_ulcer": 108,
+        "surgical_wound": 82
       },
       "tiers": {
-        "gdino_sam2": 946,
-        "audited_lab_v2": 75,
-        "ground_truth_fuseg": 125,
-        "audited_lab_v2_rescaled": 11,
-        "normal_skin_negative": 350
+        "gdino_sam2": 345,
+        "audited_lab_v2": 52,
+        "ground_truth_fuseg": 124,
+        "audited_lab_v2_rescaled": 5,
+        "normal_skin_negative": 255
       }
     },
     "val": {
-      "images_total": 330,
-      "wound_images": 255,
-      "normal_skin_images": 75,
-      "annotations_total": 320,
+      "images_total": 165,
+      "wound_images": 110,
+      "normal_skin_images": 55,
+      "annotations_total": 122,
       "images_per_class": {
-        "diabetic_foot_ulcer": 77,
-        "pressure_ulcer": 46,
-        "venous_ulcer": 56,
-        "surgical_wound": 76,
-        "normal_skin": 75
+        "diabetic_foot_ulcer": 43,
+        "pressure_ulcer": 20,
+        "venous_ulcer": 25,
+        "surgical_wound": 22,
+        "normal_skin": 55
       },
       "objects_per_class": {
-        "diabetic_foot_ulcer": 104,
-        "pressure_ulcer": 55,
-        "venous_ulcer": 62,
-        "surgical_wound": 99
+        "diabetic_foot_ulcer": 49,
+        "pressure_ulcer": 24,
+        "venous_ulcer": 27,
+        "surgical_wound": 22
       },
       "tiers": {
-        "gdino_sam2": 207,
+        "gdino_sam2": 72,
         "ground_truth_fuseg": 29,
-        "audited_lab_v2": 15,
-        "audited_lab_v2_rescaled": 4,
-        "normal_skin_negative": 75
+        "audited_lab_v2": 8,
+        "audited_lab_v2_rescaled": 1,
+        "normal_skin_negative": 55
       }
     },
     "test": {
-      "images_total": 327,
-      "wound_images": 252,
-      "normal_skin_images": 75,
-      "annotations_total": 316,
+      "images_total": 184,
+      "wound_images": 126,
+      "normal_skin_images": 58,
+      "annotations_total": 143,
       "images_per_class": {
-        "diabetic_foot_ulcer": 75,
-        "pressure_ulcer": 45,
-        "venous_ulcer": 60,
-        "surgical_wound": 72,
-        "normal_skin": 75
+        "diabetic_foot_ulcer": 55,
+        "pressure_ulcer": 26,
+        "venous_ulcer": 23,
+        "surgical_wound": 22,
+        "normal_skin": 58
       },
       "objects_per_class": {
-        "diabetic_foot_ulcer": 94,
-        "pressure_ulcer": 50,
-        "venous_ulcer": 81,
-        "surgical_wound": 91
+        "diabetic_foot_ulcer": 70,
+        "pressure_ulcer": 26,
+        "venous_ulcer": 25,
+        "surgical_wound": 22
       },
       "tiers": {
-        "gdino_sam2": 219,
+        "gdino_sam2": 94,
         "audited_lab_v2": 5,
         "ground_truth_fuseg": 26,
-        "audited_lab_v2_rescaled": 2,
-        "normal_skin_negative": 75
+        "audited_lab_v2_rescaled": 1,
+        "normal_skin_negative": 58
       }
     }
   },
-  "priority_review_count": 24,
-  "elapsed_sec": 372.3,
-  "post_audit_cleanup": {
-    "dropped_corrupt_or_censored_uids": [
-      "diabetic_foot_ulcer__00000",
-      "diabetic_foot_ulcer__00244",
-      "diabetic_foot_ulcer__00251",
-      "pressure_ulcer__01213",
-      "surgical_wound__00125",
-      "surgical_wound__00608",
-      "surgical_wound__00828",
-      "surgical_wound__01026",
-      "surgical_wound__01344",
-      "surgical_wound__01389",
-      "surgical_wound__01415",
-      "surgical_wound__01599",
-      "surgical_wound__01638",
-      "surgical_wound__01675",
-      "surgical_wound__01683",
-      "surgical_wound__01714",
-      "surgical_wound__01753",
-      "surgical_wound__01784",
-      "surgical_wound__01788",
-      "surgical_wound__01797",
-      "surgical_wound__01911",
-      "surgical_wound__01933",
-      "venous_ulcer__00143",
-      "venous_ulcer__00148",
-      "venous_ulcer__00647",
-      "venous_ulcer__00897",
-      "venous_ulcer__00999",
-      "venous_ulcer__01017"
-    ],
-    "dropped_count": 28,
-    "removed_in_top25_pass": 22,
-    "upgraded_to_audited_lab_v2_rescaled": 18
+  "audit_standard": "100pct_visual_tile_by_tile_strict",
+  "totals": {
+    "kept_images_total": 1130,
+    "kept_per_class": {
+      "diabetic_foot_ulcer": 332,
+      "pressure_ulcer": 154,
+      "venous_ulcer": 152,
+      "surgical_wound": 124,
+      "normal_skin": 368
+    },
+    "stage1_technical_rejected": 383,
+    "stage2_visual_rejected": 651
   }
 }
