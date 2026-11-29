@@ -1,29 +1,4 @@
-Total casos marcados para revisión prioritaria: 50
-  [train] surgical_wound__01415          | flag=fallback_box         | score=0.153
-  [test ] pressure_ulcer__01213          | flag=fallback_box         | score=0.180
-  [train] venous_ulcer__00897            | flag=fallback_box         | score=0.183
-  [train] venous_ulcer__01017            | flag=fallback_box         | score=0.191
-  [train] venous_ulcer__00647            | flag=fallback_box         | score=0.192
-  [train] diabetic_foot_ulcer__00251     | flag=fallback_box         | score=0.215
-  [train] surgical_wound__00608          | flag=fallback_box         | score=0.217
-  [test ] surgical_wound__01714          | flag=fallback_box         | score=0.222
-  [train] surgical_wound__00125          | flag=low_score_0.22       | score=0.224
-  [train] surgical_wound__01788          | flag=low_score_0.22       | score=0.224
-  [val  ] venous_ulcer__00999            | flag=fallback_box         | score=0.225
-  [train] surgical_wound__01675          | flag=low_score_0.23       | score=0.229
-  [val  ] venous_ulcer__00148            | flag=low_score_0.23       | score=0.230
-  [train] surgical_wound__01683          | flag=low_score_0.23       | score=0.231
-  [train] surgical_wound__01638          | flag=low_score_0.23       | score=0.231
-  [train] diabetic_foot_ulcer__00244     | flag=low_score_0.23       | score=0.234
-  [train] venous_ulcer__00143            | flag=fallback_box         | score=0.237
-  [train] diabetic_foot_ulcer__00000     | flag=low_score_0.24       | score=0.239
-  [train] surgical_wound__01933          | flag=low_score_0.24       | score=0.241
-  [train] surgical_wound__01797          | flag=low_score_0.24       | score=0.241
-  [test ] surgical_wound__01344          | flag=low_score_0.24       | score=0.241
-  [train] surgical_wound__01911          | flag=low_score_0.24       | score=0.242
-  [train] surgical_wound__01026          | flag=low_score_0.24       | score=0.243
-  [test ] surgical_wound__01599          | flag=low_score_0.24       | score=0.244
-  [test ] surgical_wound__00828          | flag=low_score_0.24       | score=0.245
+Total casos restantes marcados para revisión prioritaria: 24
   [train] surgical_wound__01921          | flag=low_score_0.25       | score=0.246
   [train] surgical_wound__01065          | flag=low_score_0.25       | score=0.247
   [train] surgical_wound__00133          | flag=low_score_0.25       | score=0.248
@@ -33,7 +8,6 @@ Total casos marcados para revisión prioritaria: 50
   [train] surgical_wound__01770          | flag=tiny_mask_0.0019     | score=0.280
   [train] pressure_ulcer__01095          | flag=tiny_mask_0.0013     | score=0.301
   [test ] surgical_wound__01372          | flag=tiny_mask_0.0020     | score=0.305
-  [train] surgical_wound__01753          | flag=tiny_mask_0.0018     | score=0.305
   [test ] venous_ulcer__00928            | flag=tiny_mask_0.0020     | score=0.306
   [val  ] pressure_ulcer__00428          | flag=tiny_mask_0.0017     | score=0.309
   [train] venous_ulcer__00797            | flag=fallback_box         | score=0.312

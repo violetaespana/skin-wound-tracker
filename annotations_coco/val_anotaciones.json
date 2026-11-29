@@ -1814,18 +1814,6 @@
     },
     {
       "id": 152,
-      "file_name": "venous_ulcer/venous_ulcer__00148.jpg",
-      "uid": "venous_ulcer__00148",
-      "group_id": "AZH_venous_ulcer_11",
-      "source": "AZH_UWM",
-      "class_name": "venous_ulcer",
-      "split": "val",
-      "width": 133,
-      "height": 133,
-      "annotation_tier": "gdino_sam2"
-    },
-    {
-      "id": 153,
       "file_name": "venous_ulcer/venous_ulcer__00149.jpg",
       "uid": "venous_ulcer__00149",
       "group_id": "AZH_venous_ulcer_11",
@@ -1837,7 +1825,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 154,
+      "id": 153,
       "file_name": "venous_ulcer/venous_ulcer__00150.jpg",
       "uid": "venous_ulcer__00150",
       "group_id": "AZH_venous_ulcer_11",
@@ -1849,7 +1837,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 155,
+      "id": 154,
       "file_name": "venous_ulcer/venous_ulcer__00151.jpg",
       "uid": "venous_ulcer__00151",
       "group_id": "AZH_venous_ulcer_11",
@@ -1861,7 +1849,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 156,
+      "id": 155,
       "file_name": "venous_ulcer/venous_ulcer__00152.jpg",
       "uid": "venous_ulcer__00152",
       "group_id": "AZH_venous_ulcer_11",
@@ -1873,7 +1861,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 157,
+      "id": 156,
       "file_name": "venous_ulcer/venous_ulcer__00724.jpg",
       "uid": "venous_ulcer__00724",
       "group_id": "AZH_venous_ulcer_34",
@@ -1885,7 +1873,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 158,
+      "id": 157,
       "file_name": "venous_ulcer/venous_ulcer__00650.jpg",
       "uid": "venous_ulcer__00650",
       "group_id": "AZH_venous_ulcer_113",
@@ -1897,7 +1885,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 159,
+      "id": 158,
       "file_name": "venous_ulcer/venous_ulcer__00670.jpg",
       "uid": "venous_ulcer__00670",
       "group_id": "AZH_venous_ulcer_125",
@@ -1909,7 +1897,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 160,
+      "id": 159,
       "file_name": "venous_ulcer/venous_ulcer__00653.jpg",
       "uid": "venous_ulcer__00653",
       "group_id": "AZH_venous_ulcer_115",
@@ -1921,7 +1909,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 161,
+      "id": 160,
       "file_name": "venous_ulcer/venous_ulcer__00654.jpg",
       "uid": "venous_ulcer__00654",
       "group_id": "AZH_venous_ulcer_115",
@@ -1933,7 +1921,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 162,
+      "id": 161,
       "file_name": "venous_ulcer/venous_ulcer__01010.jpg",
       "uid": "venous_ulcer__01010",
       "group_id": "venous_ulcer__01010",
@@ -1945,7 +1933,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 163,
+      "id": 162,
       "file_name": "venous_ulcer/venous_ulcer__00988.jpg",
       "uid": "venous_ulcer__00988",
       "group_id": "venous_ulcer__00988",
@@ -1957,7 +1945,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 164,
+      "id": 163,
       "file_name": "venous_ulcer/venous_ulcer__00978.jpg",
       "uid": "venous_ulcer__00978",
       "group_id": "venous_ulcer__00978",
@@ -1969,7 +1957,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 165,
+      "id": 164,
       "file_name": "venous_ulcer/venous_ulcer__01024.jpg",
       "uid": "venous_ulcer__01024",
       "group_id": "venous_ulcer__01024",
@@ -1981,7 +1969,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 166,
+      "id": 165,
       "file_name": "venous_ulcer/venous_ulcer__00990.jpg",
       "uid": "venous_ulcer__00990",
       "group_id": "venous_ulcer__00990",
@@ -1993,7 +1981,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 167,
+      "id": 166,
       "file_name": "venous_ulcer/venous_ulcer__00919.jpg",
       "uid": "venous_ulcer__00919",
       "group_id": "venous_ulcer__00919",
@@ -2005,7 +1993,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 168,
+      "id": 167,
       "file_name": "venous_ulcer/venous_ulcer__01003.jpg",
       "uid": "venous_ulcer__01003",
       "group_id": "venous_ulcer__01003",
@@ -2017,7 +2005,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 169,
+      "id": 168,
       "file_name": "venous_ulcer/venous_ulcer__00921.jpg",
       "uid": "venous_ulcer__00921",
       "group_id": "venous_ulcer__00921",
@@ -2029,7 +2017,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 170,
+      "id": 169,
       "file_name": "venous_ulcer/venous_ulcer__00954.jpg",
       "uid": "venous_ulcer__00954",
       "group_id": "venous_ulcer__00954",
@@ -2041,7 +2029,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 171,
+      "id": 170,
       "file_name": "venous_ulcer/venous_ulcer__00896.jpg",
       "uid": "venous_ulcer__00896",
       "group_id": "venous_ulcer__00896",
@@ -2053,7 +2041,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 172,
+      "id": 171,
       "file_name": "venous_ulcer/venous_ulcer__00972.jpg",
       "uid": "venous_ulcer__00972",
       "group_id": "venous_ulcer__00972",
@@ -2065,7 +2053,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 173,
+      "id": 172,
       "file_name": "venous_ulcer/venous_ulcer__00934.jpg",
       "uid": "venous_ulcer__00934",
       "group_id": "venous_ulcer__00934",
@@ -2077,19 +2065,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 174,
-      "file_name": "venous_ulcer/venous_ulcer__00999.jpg",
-      "uid": "venous_ulcer__00999",
-      "group_id": "venous_ulcer__00999",
-      "source": "Medetec",
-      "class_name": "venous_ulcer",
-      "split": "val",
-      "width": 560,
-      "height": 405,
-      "annotation_tier": "gdino_sam2"
-    },
-    {
-      "id": 175,
+      "id": 173,
       "file_name": "venous_ulcer/venous_ulcer__00986.jpg",
       "uid": "venous_ulcer__00986",
       "group_id": "venous_ulcer__00986",
@@ -2101,7 +2077,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 176,
+      "id": 174,
       "file_name": "venous_ulcer/venous_ulcer__00997.jpg",
       "uid": "venous_ulcer__00997",
       "group_id": "venous_ulcer__00997",
@@ -2113,7 +2089,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 177,
+      "id": 175,
       "file_name": "venous_ulcer/venous_ulcer__00940.jpg",
       "uid": "venous_ulcer__00940",
       "group_id": "venous_ulcer__00940",
@@ -2125,7 +2101,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 178,
+      "id": 176,
       "file_name": "venous_ulcer/venous_ulcer__00946.jpg",
       "uid": "venous_ulcer__00946",
       "group_id": "venous_ulcer__00946",
@@ -2137,7 +2113,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 179,
+      "id": 177,
       "file_name": "venous_ulcer/venous_ulcer__01005.jpg",
       "uid": "venous_ulcer__01005",
       "group_id": "venous_ulcer__01005",
@@ -2149,7 +2125,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 180,
+      "id": 178,
       "file_name": "venous_ulcer/venous_ulcer__00991.jpg",
       "uid": "venous_ulcer__00991",
       "group_id": "venous_ulcer__00991",
@@ -2161,7 +2137,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 181,
+      "id": 179,
       "file_name": "venous_ulcer/venous_ulcer__00892.jpg",
       "uid": "venous_ulcer__00892",
       "group_id": "venous_ulcer__00892",
@@ -2173,7 +2149,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 182,
+      "id": 180,
       "file_name": "surgical_wound/surgical_wound__00597.jpg",
       "uid": "surgical_wound__00597",
       "group_id": "AZH_surgical_wound_67",
@@ -2185,7 +2161,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 183,
+      "id": 181,
       "file_name": "surgical_wound/surgical_wound__00598.jpg",
       "uid": "surgical_wound__00598",
       "group_id": "AZH_surgical_wound_67",
@@ -2197,7 +2173,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 184,
+      "id": 182,
       "file_name": "surgical_wound/surgical_wound__00626.jpg",
       "uid": "surgical_wound__00626",
       "group_id": "AZH_surgical_wound_93",
@@ -2209,7 +2185,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 185,
+      "id": 183,
       "file_name": "surgical_wound/surgical_wound__00594.jpg",
       "uid": "surgical_wound__00594",
       "group_id": "AZH_surgical_wound_64",
@@ -2221,7 +2197,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 186,
+      "id": 184,
       "file_name": "surgical_wound/surgical_wound__00595.jpg",
       "uid": "surgical_wound__00595",
       "group_id": "AZH_surgical_wound_64",
@@ -2233,7 +2209,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 187,
+      "id": 185,
       "file_name": "surgical_wound/surgical_wound__00526.jpg",
       "uid": "surgical_wound__00526",
       "group_id": "AZH_surgical_wound_117",
@@ -2245,7 +2221,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 188,
+      "id": 186,
       "file_name": "surgical_wound/surgical_wound__00524.jpg",
       "uid": "surgical_wound__00524",
       "group_id": "AZH_surgical_wound_115",
@@ -2257,7 +2233,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 189,
+      "id": 187,
       "file_name": "surgical_wound/surgical_wound__00605.jpg",
       "uid": "surgical_wound__00605",
       "group_id": "AZH_surgical_wound_73",
@@ -2269,7 +2245,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 190,
+      "id": 188,
       "file_name": "surgical_wound/surgical_wound__00603.jpg",
       "uid": "surgical_wound__00603",
       "group_id": "AZH_surgical_wound_71",
@@ -2281,7 +2257,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 191,
+      "id": 189,
       "file_name": "surgical_wound/surgical_wound__00531.jpg",
       "uid": "surgical_wound__00531",
       "group_id": "AZH_surgical_wound_120",
@@ -2293,7 +2269,7 @@
       "annotation_tier": "audited_lab_v2"
     },
     {
-      "id": 192,
+      "id": 190,
       "file_name": "surgical_wound/surgical_wound__00620.jpg",
       "uid": "surgical_wound__00620",
       "group_id": "AZH_surgical_wound_88",
@@ -2305,7 +2281,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 193,
+      "id": 191,
       "file_name": "surgical_wound/surgical_wound__00513.jpg",
       "uid": "surgical_wound__00513",
       "group_id": "AZH_surgical_wound_103",
@@ -2317,7 +2293,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 194,
+      "id": 192,
       "file_name": "surgical_wound/surgical_wound__00528.jpg",
       "uid": "surgical_wound__00528",
       "group_id": "AZH_surgical_wound_11",
@@ -2329,7 +2305,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 195,
+      "id": 193,
       "file_name": "surgical_wound/surgical_wound__00529.jpg",
       "uid": "surgical_wound__00529",
       "group_id": "AZH_surgical_wound_11",
@@ -2341,7 +2317,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 196,
+      "id": 194,
       "file_name": "surgical_wound/surgical_wound__00530.jpg",
       "uid": "surgical_wound__00530",
       "group_id": "AZH_surgical_wound_11",
@@ -2353,7 +2329,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 197,
+      "id": 195,
       "file_name": "surgical_wound/surgical_wound__00600.jpg",
       "uid": "surgical_wound__00600",
       "group_id": "AZH_surgical_wound_6",
@@ -2365,7 +2341,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 198,
+      "id": 196,
       "file_name": "surgical_wound/surgical_wound__00601.jpg",
       "uid": "surgical_wound__00601",
       "group_id": "AZH_surgical_wound_6",
@@ -2377,7 +2353,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 199,
+      "id": 197,
       "file_name": "surgical_wound/surgical_wound__00582.jpg",
       "uid": "surgical_wound__00582",
       "group_id": "AZH_surgical_wound_55",
@@ -2389,7 +2365,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 200,
+      "id": 198,
       "file_name": "surgical_wound/surgical_wound__00575.jpg",
       "uid": "surgical_wound__00575",
       "group_id": "AZH_surgical_wound_48",
@@ -2401,7 +2377,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 201,
+      "id": 199,
       "file_name": "surgical_wound/surgical_wound__00514.jpg",
       "uid": "surgical_wound__00514",
       "group_id": "AZH_surgical_wound_105",
@@ -2413,7 +2389,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 202,
+      "id": 200,
       "file_name": "surgical_wound/surgical_wound__00109.jpg",
       "uid": "surgical_wound__00109",
       "group_id": "AZH_surgical_wound_14",
@@ -2425,7 +2401,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 203,
+      "id": 201,
       "file_name": "surgical_wound/surgical_wound__00585.jpg",
       "uid": "surgical_wound__00585",
       "group_id": "AZH_surgical_wound_59",
@@ -2437,7 +2413,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 204,
+      "id": 202,
       "file_name": "surgical_wound/surgical_wound__00572.jpg",
       "uid": "surgical_wound__00572",
       "group_id": "AZH_surgical_wound_44",
@@ -2449,7 +2425,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 205,
+      "id": 203,
       "file_name": "surgical_wound/surgical_wound__00116.jpg",
       "uid": "surgical_wound__00116",
       "group_id": "AZH_surgical_wound_26",
@@ -2461,7 +2437,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 206,
+      "id": 204,
       "file_name": "surgical_wound/surgical_wound__00117.jpg",
       "uid": "surgical_wound__00117",
       "group_id": "AZH_surgical_wound_26",
@@ -2473,7 +2449,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 207,
+      "id": 205,
       "file_name": "surgical_wound/surgical_wound__01050.jpg",
       "uid": "surgical_wound__01050",
       "group_id": "surgical_wound__01050",
@@ -2485,7 +2461,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 208,
+      "id": 206,
       "file_name": "surgical_wound/surgical_wound__01034.jpg",
       "uid": "surgical_wound__01034",
       "group_id": "surgical_wound__01034",
@@ -2497,7 +2473,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 209,
+      "id": 207,
       "file_name": "surgical_wound/surgical_wound__01045.jpg",
       "uid": "surgical_wound__01045",
       "group_id": "surgical_wound__01045",
@@ -2509,7 +2485,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 210,
+      "id": 208,
       "file_name": "surgical_wound/surgical_wound__01068.jpg",
       "uid": "surgical_wound__01068",
       "group_id": "surgical_wound__01068",
@@ -2521,7 +2497,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 211,
+      "id": 209,
       "file_name": "surgical_wound/surgical_wound__01033.jpg",
       "uid": "surgical_wound__01033",
       "group_id": "surgical_wound__01033",
@@ -2533,7 +2509,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 212,
+      "id": 210,
       "file_name": "surgical_wound/surgical_wound__01044.jpg",
       "uid": "surgical_wound__01044",
       "group_id": "surgical_wound__01044",
@@ -2545,7 +2521,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 213,
+      "id": 211,
       "file_name": "surgical_wound/surgical_wound__01076.jpg",
       "uid": "surgical_wound__01076",
       "group_id": "surgical_wound__01076",
@@ -2557,7 +2533,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 214,
+      "id": 212,
       "file_name": "surgical_wound/surgical_wound__00834.jpg",
       "uid": "surgical_wound__00834",
       "group_id": "surgical_wound__00834",
@@ -2569,7 +2545,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 215,
+      "id": 213,
       "file_name": "surgical_wound/surgical_wound__00839.jpg",
       "uid": "surgical_wound__00839",
       "group_id": "surgical_wound__00839",
@@ -2581,7 +2557,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 216,
+      "id": 214,
       "file_name": "surgical_wound/surgical_wound__01040.jpg",
       "uid": "surgical_wound__01040",
       "group_id": "surgical_wound__01040",
@@ -2593,7 +2569,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 217,
+      "id": 215,
       "file_name": "surgical_wound/surgical_wound__01425.jpg",
       "uid": "surgical_wound__01425",
       "group_id": "surgical_wound__01425",
@@ -2605,7 +2581,7 @@
       "annotation_tier": "audited_lab_v2_rescaled"
     },
     {
-      "id": 218,
+      "id": 216,
       "file_name": "surgical_wound/surgical_wound__01730.jpg",
       "uid": "surgical_wound__01730",
       "group_id": "surgical_wound__01730",
@@ -2617,7 +2593,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 219,
+      "id": 217,
       "file_name": "surgical_wound/surgical_wound__01555.jpg",
       "uid": "surgical_wound__01555",
       "group_id": "surgical_wound__01555",
@@ -2629,7 +2605,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 220,
+      "id": 218,
       "file_name": "surgical_wound/surgical_wound__01330.jpg",
       "uid": "surgical_wound__01330",
       "group_id": "surgical_wound__01330",
@@ -2641,7 +2617,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 221,
+      "id": 219,
       "file_name": "surgical_wound/surgical_wound__01288.jpg",
       "uid": "surgical_wound__01288",
       "group_id": "surgical_wound__01288",
@@ -2653,7 +2629,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 222,
+      "id": 220,
       "file_name": "surgical_wound/surgical_wound__01305.jpg",
       "uid": "surgical_wound__01305",
       "group_id": "surgical_wound__01305",
@@ -2665,7 +2641,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 223,
+      "id": 221,
       "file_name": "surgical_wound/surgical_wound__01356.jpg",
       "uid": "surgical_wound__01356",
       "group_id": "surgical_wound__01356",
@@ -2677,7 +2653,7 @@
       "annotation_tier": "audited_lab_v2_rescaled"
     },
     {
-      "id": 224,
+      "id": 222,
       "file_name": "surgical_wound/surgical_wound__01855.jpg",
       "uid": "surgical_wound__01855",
       "group_id": "surgical_wound__01855",
@@ -2689,7 +2665,7 @@
       "annotation_tier": "audited_lab_v2_rescaled"
     },
     {
-      "id": 225,
+      "id": 223,
       "file_name": "surgical_wound/surgical_wound__01885.jpg",
       "uid": "surgical_wound__01885",
       "group_id": "surgical_wound__01885",
@@ -2701,7 +2677,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 226,
+      "id": 224,
       "file_name": "surgical_wound/surgical_wound__01823.jpg",
       "uid": "surgical_wound__01823",
       "group_id": "surgical_wound__01823",
@@ -2713,7 +2689,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 227,
+      "id": 225,
       "file_name": "surgical_wound/surgical_wound__01627.jpg",
       "uid": "surgical_wound__01627",
       "group_id": "surgical_wound__01627",
@@ -2725,7 +2701,7 @@
       "annotation_tier": "audited_lab_v2"
     },
     {
-      "id": 228,
+      "id": 226,
       "file_name": "surgical_wound/surgical_wound__01712.jpg",
       "uid": "surgical_wound__01712",
       "group_id": "surgical_wound__01712",
@@ -2737,7 +2713,7 @@
       "annotation_tier": "audited_lab_v2"
     },
     {
-      "id": 229,
+      "id": 227,
       "file_name": "surgical_wound/surgical_wound__01451.jpg",
       "uid": "surgical_wound__01451",
       "group_id": "surgical_wound__01451",
@@ -2749,7 +2725,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 230,
+      "id": 228,
       "file_name": "surgical_wound/surgical_wound__01290.jpg",
       "uid": "surgical_wound__01290",
       "group_id": "surgical_wound__01290",
@@ -2761,7 +2737,7 @@
       "annotation_tier": "audited_lab_v2"
     },
     {
-      "id": 231,
+      "id": 229,
       "file_name": "surgical_wound/surgical_wound__01486.jpg",
       "uid": "surgical_wound__01486",
       "group_id": "surgical_wound__01486",
@@ -2773,7 +2749,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 232,
+      "id": 230,
       "file_name": "surgical_wound/surgical_wound__01626.jpg",
       "uid": "surgical_wound__01626",
       "group_id": "surgical_wound__01626",
@@ -2785,7 +2761,7 @@
       "annotation_tier": "audited_lab_v2_rescaled"
     },
     {
-      "id": 233,
+      "id": 231,
       "file_name": "surgical_wound/surgical_wound__01461.jpg",
       "uid": "surgical_wound__01461",
       "group_id": "surgical_wound__01461",
@@ -2797,7 +2773,7 @@
       "annotation_tier": "audited_lab_v2"
     },
     {
-      "id": 234,
+      "id": 232,
       "file_name": "surgical_wound/surgical_wound__01883.jpg",
       "uid": "surgical_wound__01883",
       "group_id": "surgical_wound__01883",
@@ -2809,7 +2785,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 235,
+      "id": 233,
       "file_name": "surgical_wound/surgical_wound__01611.jpg",
       "uid": "surgical_wound__01611",
       "group_id": "surgical_wound__01611",
@@ -2821,7 +2797,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 236,
+      "id": 234,
       "file_name": "surgical_wound/surgical_wound__01331.jpg",
       "uid": "surgical_wound__01331",
       "group_id": "surgical_wound__01331",
@@ -2833,7 +2809,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 237,
+      "id": 235,
       "file_name": "surgical_wound/surgical_wound__01744.jpg",
       "uid": "surgical_wound__01744",
       "group_id": "surgical_wound__01744",
@@ -2845,7 +2821,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 238,
+      "id": 236,
       "file_name": "surgical_wound/surgical_wound__01494.jpg",
       "uid": "surgical_wound__01494",
       "group_id": "surgical_wound__01494",
@@ -2857,7 +2833,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 239,
+      "id": 237,
       "file_name": "surgical_wound/surgical_wound__01468.jpg",
       "uid": "surgical_wound__01468",
       "group_id": "surgical_wound__01468",
@@ -2869,7 +2845,7 @@
       "annotation_tier": "audited_lab_v2"
     },
     {
-      "id": 240,
+      "id": 238,
       "file_name": "surgical_wound/surgical_wound__01951.jpg",
       "uid": "surgical_wound__01951",
       "group_id": "surgical_wound__01951",
@@ -2881,7 +2857,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 241,
+      "id": 239,
       "file_name": "surgical_wound/surgical_wound__01436.jpg",
       "uid": "surgical_wound__01436",
       "group_id": "surgical_wound__01436",
@@ -2893,7 +2869,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 242,
+      "id": 240,
       "file_name": "surgical_wound/surgical_wound__01373.jpg",
       "uid": "surgical_wound__01373",
       "group_id": "surgical_wound__01373",
@@ -2905,7 +2881,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 243,
+      "id": 241,
       "file_name": "surgical_wound/surgical_wound__01393.jpg",
       "uid": "surgical_wound__01393",
       "group_id": "surgical_wound__01393",
@@ -2917,7 +2893,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 244,
+      "id": 242,
       "file_name": "surgical_wound/surgical_wound__01752.jpg",
       "uid": "surgical_wound__01752",
       "group_id": "surgical_wound__01752",
@@ -2929,7 +2905,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 245,
+      "id": 243,
       "file_name": "surgical_wound/surgical_wound__01703.jpg",
       "uid": "surgical_wound__01703",
       "group_id": "surgical_wound__01703",
@@ -2941,7 +2917,7 @@
       "annotation_tier": "audited_lab_v2"
     },
     {
-      "id": 246,
+      "id": 244,
       "file_name": "surgical_wound/surgical_wound__01520.jpg",
       "uid": "surgical_wound__01520",
       "group_id": "surgical_wound__01520",
@@ -2953,7 +2929,7 @@
       "annotation_tier": "audited_lab_v2"
     },
     {
-      "id": 247,
+      "id": 245,
       "file_name": "surgical_wound/surgical_wound__01433.jpg",
       "uid": "surgical_wound__01433",
       "group_id": "surgical_wound__01433",
@@ -2965,7 +2941,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 248,
+      "id": 246,
       "file_name": "surgical_wound/surgical_wound__01719.jpg",
       "uid": "surgical_wound__01719",
       "group_id": "surgical_wound__01719",
@@ -2977,7 +2953,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 249,
+      "id": 247,
       "file_name": "surgical_wound/surgical_wound__01795.jpg",
       "uid": "surgical_wound__01795",
       "group_id": "surgical_wound__01795",
@@ -2989,7 +2965,7 @@
       "annotation_tier": "audited_lab_v2"
     },
     {
-      "id": 250,
+      "id": 248,
       "file_name": "surgical_wound/surgical_wound__01953.jpg",
       "uid": "surgical_wound__01953",
       "group_id": "surgical_wound__01953",
@@ -3001,7 +2977,7 @@
       "annotation_tier": "audited_lab_v2"
     },
     {
-      "id": 251,
+      "id": 249,
       "file_name": "surgical_wound/surgical_wound__01930.jpg",
       "uid": "surgical_wound__01930",
       "group_id": "surgical_wound__01930",
@@ -3013,7 +2989,7 @@
       "annotation_tier": "audited_lab_v2"
     },
     {
-      "id": 252,
+      "id": 250,
       "file_name": "surgical_wound/surgical_wound__01507.jpg",
       "uid": "surgical_wound__01507",
       "group_id": "surgical_wound__01507",
@@ -3025,7 +3001,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 253,
+      "id": 251,
       "file_name": "surgical_wound/surgical_wound__01866.jpg",
       "uid": "surgical_wound__01866",
       "group_id": "surgical_wound__01866",
@@ -3037,7 +3013,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 254,
+      "id": 252,
       "file_name": "surgical_wound/surgical_wound__01664.jpg",
       "uid": "surgical_wound__01664",
       "group_id": "surgical_wound__01664",
@@ -3049,7 +3025,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 255,
+      "id": 253,
       "file_name": "surgical_wound/surgical_wound__01402.jpg",
       "uid": "surgical_wound__01402",
       "group_id": "surgical_wound__01402",
@@ -3061,7 +3037,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 256,
+      "id": 254,
       "file_name": "surgical_wound/surgical_wound__01471.jpg",
       "uid": "surgical_wound__01471",
       "group_id": "surgical_wound__01471",
@@ -3073,7 +3049,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 257,
+      "id": 255,
       "file_name": "surgical_wound/surgical_wound__01757.jpg",
       "uid": "surgical_wound__01757",
       "group_id": "surgical_wound__01757",
@@ -3085,7 +3061,7 @@
       "annotation_tier": "gdino_sam2"
     },
     {
-      "id": 258,
+      "id": 256,
       "file_name": "normal_skin/normal_skin__00050.jpg",
       "uid": "normal_skin__00050",
       "group_id": "AZH_normal_skin_79",
@@ -3097,7 +3073,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 259,
+      "id": 257,
       "file_name": "normal_skin/normal_skin__00376.jpg",
       "uid": "normal_skin__00376",
       "group_id": "AZH_normal_skin_42",
@@ -3109,7 +3085,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 260,
+      "id": 258,
       "file_name": "normal_skin/normal_skin__00067.jpg",
       "uid": "normal_skin__00067",
       "group_id": "AZH_normal_skin_99",
@@ -3121,7 +3097,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 261,
+      "id": 259,
       "file_name": "normal_skin/normal_skin__00824.jpg",
       "uid": "normal_skin__00824",
       "group_id": "AZH_normal_skin_75",
@@ -3133,7 +3109,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 262,
+      "id": 260,
       "file_name": "normal_skin/normal_skin__00401.jpg",
       "uid": "normal_skin__00401",
       "group_id": "AZH_normal_skin_68",
@@ -3145,7 +3121,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 263,
+      "id": 261,
       "file_name": "normal_skin/normal_skin__00385.jpg",
       "uid": "normal_skin__00385",
       "group_id": "AZH_normal_skin_51",
@@ -3157,7 +3133,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 264,
+      "id": 262,
       "file_name": "normal_skin/normal_skin__00818.jpg",
       "uid": "normal_skin__00818",
       "group_id": "AZH_normal_skin_31",
@@ -3169,7 +3145,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 265,
+      "id": 263,
       "file_name": "normal_skin/normal_skin__00821.jpg",
       "uid": "normal_skin__00821",
       "group_id": "AZH_normal_skin_43",
@@ -3181,7 +3157,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 266,
+      "id": 264,
       "file_name": "normal_skin/normal_skin__00057.jpg",
       "uid": "normal_skin__00057",
       "group_id": "AZH_normal_skin_88",
@@ -3193,7 +3169,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 267,
+      "id": 265,
       "file_name": "normal_skin/normal_skin__00054.jpg",
       "uid": "normal_skin__00054",
       "group_id": "AZH_normal_skin_84",
@@ -3205,7 +3181,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 268,
+      "id": 266,
       "file_name": "normal_skin/normal_skin__00356.jpg",
       "uid": "normal_skin__00356",
       "group_id": "AZH_normal_skin_20",
@@ -3217,7 +3193,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 269,
+      "id": 267,
       "file_name": "normal_skin/normal_skin__00351.jpg",
       "uid": "normal_skin__00351",
       "group_id": "AZH_normal_skin_16",
@@ -3229,7 +3205,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 270,
+      "id": 268,
       "file_name": "normal_skin/normal_skin__00055.jpg",
       "uid": "normal_skin__00055",
       "group_id": "AZH_normal_skin_85",
@@ -3241,7 +3217,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 271,
+      "id": 269,
       "file_name": "normal_skin/normal_skin__00390.jpg",
       "uid": "normal_skin__00390",
       "group_id": "AZH_normal_skin_57",
@@ -3253,7 +3229,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 272,
+      "id": 270,
       "file_name": "normal_skin/normal_skin__00368.jpg",
       "uid": "normal_skin__00368",
       "group_id": "AZH_normal_skin_34",
@@ -3265,7 +3241,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 273,
+      "id": 271,
       "file_name": "normal_skin/normal_skin__04177.jpg",
       "uid": "normal_skin__04177",
       "group_id": "normal_skin__04177",
@@ -3277,7 +3253,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 274,
+      "id": 272,
       "file_name": "normal_skin/normal_skin__05690.jpg",
       "uid": "normal_skin__05690",
       "group_id": "normal_skin__05690",
@@ -3289,7 +3265,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 275,
+      "id": 273,
       "file_name": "normal_skin/normal_skin__04990.jpg",
       "uid": "normal_skin__04990",
       "group_id": "normal_skin__04990",
@@ -3301,7 +3277,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 276,
+      "id": 274,
       "file_name": "normal_skin/normal_skin__03769.jpg",
       "uid": "normal_skin__03769",
       "group_id": "normal_skin__03769",
@@ -3313,7 +3289,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 277,
+      "id": 275,
       "file_name": "normal_skin/normal_skin__03581.jpg",
       "uid": "normal_skin__03581",
       "group_id": "normal_skin__03581",
@@ -3325,7 +3301,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 278,
+      "id": 276,
       "file_name": "normal_skin/normal_skin__05478.jpg",
       "uid": "normal_skin__05478",
       "group_id": "normal_skin__05478",
@@ -3337,7 +3313,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 279,
+      "id": 277,
       "file_name": "normal_skin/normal_skin__03451.jpg",
       "uid": "normal_skin__03451",
       "group_id": "normal_skin__03451",
@@ -3349,7 +3325,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 280,
+      "id": 278,
       "file_name": "normal_skin/normal_skin__03391.jpg",
       "uid": "normal_skin__03391",
       "group_id": "normal_skin__03391",
@@ -3361,7 +3337,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 281,
+      "id": 279,
       "file_name": "normal_skin/normal_skin__04676.jpg",
       "uid": "normal_skin__04676",
       "group_id": "normal_skin__04676",
@@ -3373,7 +3349,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 282,
+      "id": 280,
       "file_name": "normal_skin/normal_skin__04810.jpg",
       "uid": "normal_skin__04810",
       "group_id": "normal_skin__04810",
@@ -3385,7 +3361,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 283,
+      "id": 281,
       "file_name": "normal_skin/normal_skin__04508.jpg",
       "uid": "normal_skin__04508",
       "group_id": "normal_skin__04508",
@@ -3397,7 +3373,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 284,
+      "id": 282,
       "file_name": "normal_skin/normal_skin__04987.jpg",
       "uid": "normal_skin__04987",
       "group_id": "normal_skin__04987",
@@ -3409,7 +3385,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 285,
+      "id": 283,
       "file_name": "normal_skin/normal_skin__05192.jpg",
       "uid": "normal_skin__05192",
       "group_id": "normal_skin__05192",
@@ -3421,7 +3397,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 286,
+      "id": 284,
       "file_name": "normal_skin/normal_skin__05251.jpg",
       "uid": "normal_skin__05251",
       "group_id": "normal_skin__05251",
@@ -3433,7 +3409,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 287,
+      "id": 285,
       "file_name": "normal_skin/normal_skin__05665.jpg",
       "uid": "normal_skin__05665",
       "group_id": "normal_skin__05665",
@@ -3445,7 +3421,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 288,
+      "id": 286,
       "file_name": "normal_skin/normal_skin__04781.jpg",
       "uid": "normal_skin__04781",
       "group_id": "normal_skin__04781",
@@ -3457,7 +3433,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 289,
+      "id": 287,
       "file_name": "normal_skin/normal_skin__03278.jpg",
       "uid": "normal_skin__03278",
       "group_id": "normal_skin__03278",
@@ -3469,7 +3445,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 290,
+      "id": 288,
       "file_name": "normal_skin/normal_skin__05505.jpg",
       "uid": "normal_skin__05505",
       "group_id": "normal_skin__05505",
@@ -3481,7 +3457,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 291,
+      "id": 289,
       "file_name": "normal_skin/normal_skin__04398.jpg",
       "uid": "normal_skin__04398",
       "group_id": "normal_skin__04398",
@@ -3493,7 +3469,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 292,
+      "id": 290,
       "file_name": "normal_skin/normal_skin__03346.jpg",
       "uid": "normal_skin__03346",
       "group_id": "normal_skin__03346",
@@ -3505,7 +3481,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 293,
+      "id": 291,
       "file_name": "normal_skin/normal_skin__04626.jpg",
       "uid": "normal_skin__04626",
       "group_id": "normal_skin__04626",
@@ -3517,7 +3493,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 294,
+      "id": 292,
       "file_name": "normal_skin/normal_skin__05245.jpg",
       "uid": "normal_skin__05245",
       "group_id": "normal_skin__05245",
@@ -3529,7 +3505,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 295,
+      "id": 293,
       "file_name": "normal_skin/normal_skin__03646.jpg",
       "uid": "normal_skin__03646",
       "group_id": "normal_skin__03646",
@@ -3541,7 +3517,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 296,
+      "id": 294,
       "file_name": "normal_skin/normal_skin__04281.jpg",
       "uid": "normal_skin__04281",
       "group_id": "normal_skin__04281",
@@ -3553,7 +3529,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 297,
+      "id": 295,
       "file_name": "normal_skin/normal_skin__03113.jpg",
       "uid": "normal_skin__03113",
       "group_id": "normal_skin__03113",
@@ -3565,7 +3541,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 298,
+      "id": 296,
       "file_name": "normal_skin/normal_skin__03005.jpg",
       "uid": "normal_skin__03005",
       "group_id": "normal_skin__03005",
@@ -3577,7 +3553,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 299,
+      "id": 297,
       "file_name": "normal_skin/normal_skin__04230.jpg",
       "uid": "normal_skin__04230",
       "group_id": "normal_skin__04230",
@@ -3589,7 +3565,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 300,
+      "id": 298,
       "file_name": "normal_skin/normal_skin__03951.jpg",
       "uid": "normal_skin__03951",
       "group_id": "normal_skin__03951",
@@ -3601,7 +3577,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 301,
+      "id": 299,
       "file_name": "normal_skin/normal_skin__04836.jpg",
       "uid": "normal_skin__04836",
       "group_id": "normal_skin__04836",
@@ -3613,7 +3589,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 302,
+      "id": 300,
       "file_name": "normal_skin/normal_skin__03334.jpg",
       "uid": "normal_skin__03334",
       "group_id": "normal_skin__03334",
@@ -3625,7 +3601,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 303,
+      "id": 301,
       "file_name": "normal_skin/normal_skin__04249.jpg",
       "uid": "normal_skin__04249",
       "group_id": "normal_skin__04249",
@@ -3637,7 +3613,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 304,
+      "id": 302,
       "file_name": "normal_skin/normal_skin__04812.jpg",
       "uid": "normal_skin__04812",
       "group_id": "normal_skin__04812",
@@ -3649,7 +3625,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 305,
+      "id": 303,
       "file_name": "normal_skin/normal_skin__03862.jpg",
       "uid": "normal_skin__03862",
       "group_id": "normal_skin__03862",
@@ -3661,7 +3637,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 306,
+      "id": 304,
       "file_name": "normal_skin/normal_skin__02975.jpg",
       "uid": "normal_skin__02975",
       "group_id": "normal_skin__02975",
@@ -3673,7 +3649,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 307,
+      "id": 305,
       "file_name": "normal_skin/normal_skin__05040.jpg",
       "uid": "normal_skin__05040",
       "group_id": "normal_skin__05040",
@@ -3685,7 +3661,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 308,
+      "id": 306,
       "file_name": "normal_skin/normal_skin__04397.jpg",
       "uid": "normal_skin__04397",
       "group_id": "normal_skin__04397",
@@ -3697,7 +3673,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 309,
+      "id": 307,
       "file_name": "normal_skin/normal_skin__03956.jpg",
       "uid": "normal_skin__03956",
       "group_id": "normal_skin__03956",
@@ -3709,7 +3685,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 310,
+      "id": 308,
       "file_name": "normal_skin/normal_skin__04151.jpg",
       "uid": "normal_skin__04151",
       "group_id": "normal_skin__04151",
@@ -3721,7 +3697,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 311,
+      "id": 309,
       "file_name": "normal_skin/normal_skin__03852.jpg",
       "uid": "normal_skin__03852",
       "group_id": "normal_skin__03852",
@@ -3733,7 +3709,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 312,
+      "id": 310,
       "file_name": "normal_skin/normal_skin__03675.jpg",
       "uid": "normal_skin__03675",
       "group_id": "normal_skin__03675",
@@ -3745,7 +3721,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 313,
+      "id": 311,
       "file_name": "normal_skin/normal_skin__04424.jpg",
       "uid": "normal_skin__04424",
       "group_id": "normal_skin__04424",
@@ -3757,7 +3733,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 314,
+      "id": 312,
       "file_name": "normal_skin/normal_skin__03201.jpg",
       "uid": "normal_skin__03201",
       "group_id": "normal_skin__03201",
@@ -3769,7 +3745,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 315,
+      "id": 313,
       "file_name": "normal_skin/normal_skin__05618.jpg",
       "uid": "normal_skin__05618",
       "group_id": "normal_skin__05618",
@@ -3781,7 +3757,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 316,
+      "id": 314,
       "file_name": "normal_skin/normal_skin__04943.jpg",
       "uid": "normal_skin__04943",
       "group_id": "normal_skin__04943",
@@ -3793,7 +3769,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 317,
+      "id": 315,
       "file_name": "normal_skin/normal_skin__03631.jpg",
       "uid": "normal_skin__03631",
       "group_id": "normal_skin__03631",
@@ -3805,7 +3781,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 318,
+      "id": 316,
       "file_name": "normal_skin/normal_skin__05025.jpg",
       "uid": "normal_skin__05025",
       "group_id": "normal_skin__05025",
@@ -3817,7 +3793,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 319,
+      "id": 317,
       "file_name": "normal_skin/normal_skin__05321.jpg",
       "uid": "normal_skin__05321",
       "group_id": "normal_skin__05321",
@@ -3829,7 +3805,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 320,
+      "id": 318,
       "file_name": "normal_skin/normal_skin__03746.jpg",
       "uid": "normal_skin__03746",
       "group_id": "normal_skin__03746",
@@ -3841,7 +3817,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 321,
+      "id": 319,
       "file_name": "normal_skin/normal_skin__05502.jpg",
       "uid": "normal_skin__05502",
       "group_id": "normal_skin__05502",
@@ -3853,7 +3829,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 322,
+      "id": 320,
       "file_name": "normal_skin/normal_skin__03282.jpg",
       "uid": "normal_skin__03282",
       "group_id": "normal_skin__03282",
@@ -3865,7 +3841,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 323,
+      "id": 321,
       "file_name": "normal_skin/normal_skin__05426.jpg",
       "uid": "normal_skin__05426",
       "group_id": "normal_skin__05426",
@@ -3877,7 +3853,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 324,
+      "id": 322,
       "file_name": "normal_skin/normal_skin__04710.jpg",
       "uid": "normal_skin__04710",
       "group_id": "normal_skin__04710",
@@ -3889,7 +3865,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 325,
+      "id": 323,
       "file_name": "normal_skin/normal_skin__03140.jpg",
       "uid": "normal_skin__03140",
       "group_id": "normal_skin__03140",
@@ -3901,7 +3877,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 326,
+      "id": 324,
       "file_name": "normal_skin/normal_skin__03597.jpg",
       "uid": "normal_skin__03597",
       "group_id": "normal_skin__03597",
@@ -3913,7 +3889,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 327,
+      "id": 325,
       "file_name": "normal_skin/normal_skin__05014.jpg",
       "uid": "normal_skin__05014",
       "group_id": "normal_skin__05014",
@@ -3925,7 +3901,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 328,
+      "id": 326,
       "file_name": "normal_skin/normal_skin__02982.jpg",
       "uid": "normal_skin__02982",
       "group_id": "normal_skin__02982",
@@ -3937,7 +3913,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 329,
+      "id": 327,
       "file_name": "normal_skin/normal_skin__03285.jpg",
       "uid": "normal_skin__03285",
       "group_id": "normal_skin__03285",
@@ -3949,7 +3925,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 330,
+      "id": 328,
       "file_name": "normal_skin/normal_skin__03560.jpg",
       "uid": "normal_skin__03560",
       "group_id": "normal_skin__03560",
@@ -3961,7 +3937,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 331,
+      "id": 329,
       "file_name": "normal_skin/normal_skin__03029.jpg",
       "uid": "normal_skin__03029",
       "group_id": "normal_skin__03029",
@@ -3973,7 +3949,7 @@
       "annotation_tier": "normal_skin_negative"
     },
     {
-      "id": 332,
+      "id": 330,
       "file_name": "normal_skin/normal_skin__04343.jpg",
       "uid": "normal_skin__04343",
       "group_id": "normal_skin__04343",
@@ -14940,60 +14916,6 @@
       "category_id": 3,
       "segmentation": [
         [
-          55.0,
-          0.0,
-          57.0,
-          20.0,
-          67.0,
-          31.0,
-          82.0,
-          32.0,
-          88.0,
-          34.0,
-          92.0,
-          39.0,
-          92.0,
-          43.0,
-          94.0,
-          44.0,
-          95.0,
-          55.0,
-          99.0,
-          60.0,
-          118.0,
-          70.0,
-          132.0,
-          68.0,
-          132.0,
-          0.0,
-          86.0,
-          0.0,
-          85.0,
-          5.0,
-          83.0,
-          5.0,
-          80.0,
-          2.0,
-          80.0,
-          0.0
-        ]
-      ],
-      "bbox": [
-        55.0,
-        0.0,
-        77.0,
-        70.0
-      ],
-      "area": 3782.0,
-      "iscrowd": 0,
-      "score": 0.2297,
-      "id": 191,
-      "image_id": 152
-    },
-    {
-      "category_id": 3,
-      "segmentation": [
-        [
           22.0,
           0.0,
           24.0,
@@ -15021,8 +14943,8 @@
       "area": 427.0,
       "iscrowd": 0,
       "score": 0.2933,
-      "id": 192,
-      "image_id": 153
+      "id": 191,
+      "image_id": 152
     },
     {
       "category_id": 3,
@@ -15061,8 +14983,8 @@
       "area": 930.0,
       "iscrowd": 0,
       "score": 0.4083,
-      "id": 193,
-      "image_id": 154
+      "id": 192,
+      "image_id": 153
     },
     {
       "category_id": 3,
@@ -15097,8 +15019,8 @@
       "area": 191.0,
       "iscrowd": 0,
       "score": 0.4826,
-      "id": 194,
-      "image_id": 155
+      "id": 193,
+      "image_id": 154
     },
     {
       "category_id": 3,
@@ -15133,8 +15055,8 @@
       "area": 993.0,
       "iscrowd": 0,
       "score": 0.3791,
-      "id": 195,
-      "image_id": 155
+      "id": 194,
+      "image_id": 154
     },
     {
       "category_id": 3,
@@ -15171,8 +15093,8 @@
       "area": 553.0,
       "iscrowd": 0,
       "score": 0.3306,
-      "id": 196,
-      "image_id": 156
+      "id": 195,
+      "image_id": 155
     },
     {
       "category_id": 3,
@@ -15263,8 +15185,8 @@
       "area": 2546.0,
       "iscrowd": 0,
       "score": 0.4233,
-      "id": 197,
-      "image_id": 157
+      "id": 196,
+      "image_id": 156
     },
     {
       "category_id": 3,
@@ -15335,8 +15257,8 @@
       "area": 9737.0,
       "iscrowd": 0,
       "score": 0.4592,
-      "id": 198,
-      "image_id": 158
+      "id": 197,
+      "image_id": 157
     },
     {
       "category_id": 3,
@@ -15405,8 +15327,8 @@
       "area": 22359.0,
       "iscrowd": 0,
       "score": 0.553,
-      "id": 199,
-      "image_id": 159
+      "id": 198,
+      "image_id": 158
     },
     {
       "category_id": 3,
@@ -15453,8 +15375,8 @@
       "area": 1011.0,
       "iscrowd": 0,
       "score": 0.2967,
-      "id": 200,
-      "image_id": 160
+      "id": 199,
+      "image_id": 159
     },
     {
       "category_id": 3,
@@ -15529,8 +15451,8 @@
       "area": 4930.0,
       "iscrowd": 0,
       "score": 0.5833,
-      "id": 201,
-      "image_id": 161
+      "id": 200,
+      "image_id": 160
     },
     {
       "category_id": 3,
@@ -15587,8 +15509,8 @@
       "area": 31526.0,
       "iscrowd": 0,
       "score": 0.5461,
-      "id": 202,
-      "image_id": 162
+      "id": 201,
+      "image_id": 161
     },
     {
       "category_id": 3,
@@ -15619,8 +15541,8 @@
       "area": 140508.0,
       "iscrowd": 0,
       "score": 0.4145,
-      "id": 203,
-      "image_id": 163
+      "id": 202,
+      "image_id": 162
     },
     {
       "category_id": 3,
@@ -15695,8 +15617,8 @@
       "area": 21175.0,
       "iscrowd": 0,
       "score": 0.321,
-      "id": 204,
-      "image_id": 164
+      "id": 203,
+      "image_id": 163
     },
     {
       "category_id": 3,
@@ -15773,8 +15695,8 @@
       "area": 15175.0,
       "iscrowd": 0,
       "score": 0.644,
-      "id": 205,
-      "image_id": 165
+      "id": 204,
+      "image_id": 164
     },
     {
       "category_id": 3,
@@ -15847,8 +15769,8 @@
       "area": 46586.0,
       "iscrowd": 0,
       "score": 0.3435,
-      "id": 206,
-      "image_id": 166
+      "id": 205,
+      "image_id": 165
     },
     {
       "category_id": 3,
@@ -15907,8 +15829,8 @@
       "area": 37069.0,
       "iscrowd": 0,
       "score": 0.3252,
-      "id": 207,
-      "image_id": 166
+      "id": 206,
+      "image_id": 165
     },
     {
       "category_id": 3,
@@ -15955,8 +15877,8 @@
       "area": 116470.0,
       "iscrowd": 0,
       "score": 0.4161,
-      "id": 208,
-      "image_id": 167
+      "id": 207,
+      "image_id": 166
     },
     {
       "category_id": 3,
@@ -16023,8 +15945,8 @@
       "area": 33543.0,
       "iscrowd": 0,
       "score": 0.5702,
-      "id": 209,
-      "image_id": 168
+      "id": 208,
+      "image_id": 167
     },
     {
       "category_id": 3,
@@ -16095,8 +16017,8 @@
       "area": 33547.0,
       "iscrowd": 0,
       "score": 0.4002,
-      "id": 210,
-      "image_id": 169
+      "id": 209,
+      "image_id": 168
     },
     {
       "category_id": 3,
@@ -16147,8 +16069,8 @@
       "area": 62352.0,
       "iscrowd": 0,
       "score": 0.5181,
-      "id": 211,
-      "image_id": 170
+      "id": 210,
+      "image_id": 169
     },
     {
       "category_id": 3,
@@ -16275,8 +16197,8 @@
       "area": 69245.0,
       "iscrowd": 0,
       "score": 0.3987,
-      "id": 212,
-      "image_id": 171
+      "id": 211,
+      "image_id": 170
     },
     {
       "category_id": 3,
@@ -16337,8 +16259,8 @@
       "area": 55488.0,
       "iscrowd": 0,
       "score": 0.5071,
-      "id": 213,
-      "image_id": 172
+      "id": 212,
+      "image_id": 171
     },
     {
       "category_id": 3,
@@ -16393,8 +16315,8 @@
       "area": 2724.0,
       "iscrowd": 0,
       "score": 0.4332,
-      "id": 214,
-      "image_id": 173
+      "id": 213,
+      "image_id": 172
     },
     {
       "category_id": 3,
@@ -16479,44 +16401,8 @@
       "area": 12203.0,
       "iscrowd": 0,
       "score": 0.3855,
-      "id": 215,
-      "image_id": 173
-    },
-    {
-      "category_id": 3,
-      "segmentation": [
-        [
-          262.0,
-          61.0,
-          262.0,
-          66.0,
-          265.0,
-          73.0,
-          295.0,
-          72.0,
-          296.0,
-          59.0,
-          293.0,
-          55.0,
-          287.0,
-          52.0,
-          277.0,
-          51.0,
-          270.0,
-          53.0
-        ]
-      ],
-      "bbox": [
-        262.0,
-        51.0,
-        34.0,
-        22.0
-      ],
-      "area": 672.0,
-      "iscrowd": 0,
-      "score": 0.2254,
-      "id": 216,
-      "image_id": 174
+      "id": 214,
+      "image_id": 172
     },
     {
       "category_id": 3,
@@ -16603,8 +16489,8 @@
       "area": 44016.0,
       "iscrowd": 0,
       "score": 0.254,
-      "id": 217,
-      "image_id": 175
+      "id": 215,
+      "image_id": 173
     },
     {
       "category_id": 3,
@@ -16697,8 +16583,8 @@
       "area": 6769.0,
       "iscrowd": 0,
       "score": 0.3594,
-      "id": 218,
-      "image_id": 176
+      "id": 216,
+      "image_id": 174
     },
     {
       "category_id": 3,
@@ -16783,8 +16669,8 @@
       "area": 17550.0,
       "iscrowd": 0,
       "score": 0.5312,
-      "id": 219,
-      "image_id": 177
+      "id": 217,
+      "image_id": 175
     },
     {
       "category_id": 3,
@@ -16853,8 +16739,8 @@
       "area": 14749.0,
       "iscrowd": 0,
       "score": 0.5627,
-      "id": 220,
-      "image_id": 178
+      "id": 218,
+      "image_id": 176
     },
     {
       "category_id": 3,
@@ -16919,8 +16805,8 @@
       "area": 57020.0,
       "iscrowd": 0,
       "score": 0.4721,
-      "id": 221,
-      "image_id": 179
+      "id": 219,
+      "image_id": 177
     },
     {
       "category_id": 3,
@@ -16987,8 +16873,8 @@
       "area": 60596.0,
       "iscrowd": 0,
       "score": 0.4184,
-      "id": 222,
-      "image_id": 180
+      "id": 220,
+      "image_id": 178
     },
     {
       "category_id": 3,
@@ -17091,8 +16977,8 @@
       "area": 18398.0,
       "iscrowd": 0,
       "score": 0.2819,
-      "id": 223,
-      "image_id": 181
+      "id": 221,
+      "image_id": 179
     },
     {
       "category_id": 4,
@@ -17151,8 +17037,8 @@
       "area": 1194.0,
       "iscrowd": 0,
       "score": 0.2927,
-      "id": 224,
-      "image_id": 182
+      "id": 222,
+      "image_id": 180
     },
     {
       "category_id": 4,
@@ -17223,8 +17109,8 @@
       "area": 2824.0,
       "iscrowd": 0,
       "score": 0.3391,
-      "id": 225,
-      "image_id": 183
+      "id": 223,
+      "image_id": 181
     },
     {
       "category_id": 4,
@@ -17261,8 +17147,8 @@
       "area": 186.0,
       "iscrowd": 0,
       "score": 0.3129,
-      "id": 226,
-      "image_id": 183
+      "id": 224,
+      "image_id": 181
     },
     {
       "category_id": 4,
@@ -17313,8 +17199,8 @@
       "area": 2190.0,
       "iscrowd": 0,
       "score": 0.4704,
-      "id": 227,
-      "image_id": 184
+      "id": 225,
+      "image_id": 182
     },
     {
       "category_id": 4,
@@ -17361,8 +17247,8 @@
       "area": 899.0,
       "iscrowd": 0,
       "score": 0.3209,
-      "id": 228,
-      "image_id": 185
+      "id": 226,
+      "image_id": 183
     },
     {
       "category_id": 4,
@@ -17399,8 +17285,8 @@
       "area": 1134.0,
       "iscrowd": 0,
       "score": 0.3324,
-      "id": 229,
-      "image_id": 186
+      "id": 227,
+      "image_id": 184
     },
     {
       "category_id": 4,
@@ -17767,8 +17653,8 @@
       "area": 1068503.0,
       "iscrowd": 0,
       "score": 0.3825,
-      "id": 230,
-      "image_id": 187
+      "id": 228,
+      "image_id": 185
     },
     {
       "category_id": 4,
@@ -17817,8 +17703,8 @@
       "area": 5644.0,
       "iscrowd": 0,
       "score": 0.4545,
-      "id": 231,
-      "image_id": 188
+      "id": 229,
+      "image_id": 186
     },
     {
       "category_id": 4,
@@ -17905,8 +17791,8 @@
       "area": 9821.0,
       "iscrowd": 0,
       "score": 0.4142,
-      "id": 232,
-      "image_id": 189
+      "id": 230,
+      "image_id": 187
     },
     {
       "category_id": 4,
@@ -17959,8 +17845,8 @@
       "area": 4775.0,
       "iscrowd": 0,
       "score": 0.4405,
-      "id": 233,
-      "image_id": 190
+      "id": 231,
+      "image_id": 188
     },
     {
       "category_id": 4,
@@ -18007,8 +17893,8 @@
       "area": 405.0,
       "iscrowd": 0,
       "score": 0.2902,
-      "id": 234,
-      "image_id": 190
+      "id": 232,
+      "image_id": 188
     },
     {
       "category_id": 4,
@@ -18047,8 +17933,8 @@
       "area": 29200.0,
       "iscrowd": 0,
       "score": 1.0,
-      "id": 235,
-      "image_id": 191
+      "id": 233,
+      "image_id": 189
     },
     {
       "category_id": 4,
@@ -18097,8 +17983,8 @@
       "area": 938.0,
       "iscrowd": 0,
       "score": 0.3168,
-      "id": 236,
-      "image_id": 192
+      "id": 234,
+      "image_id": 190
     },
     {
       "category_id": 4,
@@ -18173,8 +18059,8 @@
       "area": 4657.0,
       "iscrowd": 0,
       "score": 0.2938,
-      "id": 237,
-      "image_id": 192
+      "id": 235,
+      "image_id": 190
     },
     {
       "category_id": 4,
@@ -18227,8 +18113,8 @@
       "area": 37647.0,
       "iscrowd": 0,
       "score": 0.3195,
-      "id": 238,
-      "image_id": 193
+      "id": 236,
+      "image_id": 191
     },
     {
       "category_id": 4,
@@ -18289,8 +18175,8 @@
       "area": 1708.0,
       "iscrowd": 0,
       "score": 0.3747,
-      "id": 239,
-      "image_id": 194
+      "id": 237,
+      "image_id": 192
     },
     {
       "category_id": 4,
@@ -18321,8 +18207,8 @@
       "area": 4278.0,
       "iscrowd": 0,
       "score": 0.4868,
-      "id": 240,
-      "image_id": 195
+      "id": 238,
+      "image_id": 193
     },
     {
       "category_id": 4,
@@ -18353,8 +18239,8 @@
       "area": 207.0,
       "iscrowd": 0,
       "score": 0.3082,
-      "id": 241,
-      "image_id": 196
+      "id": 239,
+      "image_id": 194
     },
     {
       "category_id": 4,
@@ -18425,8 +18311,8 @@
       "area": 4186.0,
       "iscrowd": 0,
       "score": 0.4079,
-      "id": 242,
-      "image_id": 197
+      "id": 240,
+      "image_id": 195
     },
     {
       "category_id": 4,
@@ -18467,8 +18353,8 @@
       "area": 6110.0,
       "iscrowd": 0,
       "score": 0.3666,
-      "id": 243,
-      "image_id": 198
+      "id": 241,
+      "image_id": 196
     },
     {
       "category_id": 4,
@@ -18517,8 +18403,8 @@
       "area": 1325.0,
       "iscrowd": 0,
       "score": 0.3835,
-      "id": 244,
-      "image_id": 199
+      "id": 242,
+      "image_id": 197
     },
     {
       "category_id": 4,
@@ -18553,8 +18439,8 @@
       "area": 378.0,
       "iscrowd": 0,
       "score": 0.3417,
-      "id": 245,
-      "image_id": 199
+      "id": 243,
+      "image_id": 197
     },
     {
       "category_id": 4,
@@ -18621,8 +18507,8 @@
       "area": 3501.0,
       "iscrowd": 0,
       "score": 0.3813,
-      "id": 246,
-      "image_id": 200
+      "id": 244,
+      "image_id": 198
     },
     {
       "category_id": 4,
@@ -18677,8 +18563,8 @@
       "area": 153814.0,
       "iscrowd": 0,
       "score": 0.4933,
-      "id": 247,
-      "image_id": 201
+      "id": 245,
+      "image_id": 199
     },
     {
       "category_id": 4,
@@ -18721,8 +18607,8 @@
       "area": 1060.0,
       "iscrowd": 0,
       "score": 0.3064,
-      "id": 248,
-      "image_id": 202
+      "id": 246,
+      "image_id": 200
     },
     {
       "category_id": 4,
@@ -18773,8 +18659,8 @@
       "area": 13314.0,
       "iscrowd": 0,
       "score": 0.4834,
-      "id": 249,
-      "image_id": 203
+      "id": 247,
+      "image_id": 201
     },
     {
       "category_id": 4,
@@ -18827,8 +18713,8 @@
       "area": 2005.0,
       "iscrowd": 0,
       "score": 0.4222,
-      "id": 250,
-      "image_id": 204
+      "id": 248,
+      "image_id": 202
     },
     {
       "category_id": 4,
@@ -18879,8 +18765,8 @@
       "area": 3535.0,
       "iscrowd": 0,
       "score": 0.3498,
-      "id": 251,
-      "image_id": 205
+      "id": 249,
+      "image_id": 203
     },
     {
       "category_id": 4,
@@ -19001,8 +18887,8 @@
       "area": 6110.0,
       "iscrowd": 0,
       "score": 0.3355,
-      "id": 252,
-      "image_id": 205
+      "id": 250,
+      "image_id": 203
     },
     {
       "category_id": 4,
@@ -19091,8 +18977,8 @@
       "area": 5279.0,
       "iscrowd": 0,
       "score": 0.3819,
-      "id": 253,
-      "image_id": 206
+      "id": 251,
+      "image_id": 204
     },
     {
       "category_id": 4,
@@ -19173,8 +19059,8 @@
       "area": 10169.0,
       "iscrowd": 0,
       "score": 0.2846,
-      "id": 254,
-      "image_id": 206
+      "id": 252,
+      "image_id": 204
     },
     {
       "category_id": 4,
@@ -19239,8 +19125,8 @@
       "area": 3411.0,
       "iscrowd": 0,
       "score": 0.3633,
-      "id": 255,
-      "image_id": 207
+      "id": 253,
+      "image_id": 205
     },
     {
       "category_id": 4,
@@ -19279,8 +19165,8 @@
       "area": 599.0,
       "iscrowd": 0,
       "score": 0.3125,
-      "id": 256,
-      "image_id": 207
+      "id": 254,
+      "image_id": 205
     },
     {
       "category_id": 4,
@@ -19339,8 +19225,8 @@
       "area": 28347.0,
       "iscrowd": 0,
       "score": 0.3279,
-      "id": 257,
-      "image_id": 208
+      "id": 255,
+      "image_id": 206
     },
     {
       "category_id": 4,
@@ -19407,8 +19293,8 @@
       "area": 1061.0,
       "iscrowd": 0,
       "score": 0.3014,
-      "id": 258,
-      "image_id": 208
+      "id": 256,
+      "image_id": 206
     },
     {
       "category_id": 4,
@@ -19459,8 +19345,8 @@
       "area": 106023.0,
       "iscrowd": 0,
       "score": 0.5245,
-      "id": 259,
-      "image_id": 209
+      "id": 257,
+      "image_id": 207
     },
     {
       "category_id": 4,
@@ -19535,8 +19421,8 @@
       "area": 34150.0,
       "iscrowd": 0,
       "score": 0.4214,
-      "id": 260,
-      "image_id": 210
+      "id": 258,
+      "image_id": 208
     },
     {
       "category_id": 4,
@@ -19589,8 +19475,8 @@
       "area": 7519.0,
       "iscrowd": 0,
       "score": 0.3249,
-      "id": 261,
-      "image_id": 211
+      "id": 259,
+      "image_id": 209
     },
     {
       "category_id": 4,
@@ -19657,8 +19543,8 @@
       "area": 6383.0,
       "iscrowd": 0,
       "score": 0.2998,
-      "id": 262,
-      "image_id": 211
+      "id": 260,
+      "image_id": 209
     },
     {
       "category_id": 4,
@@ -19717,8 +19603,8 @@
       "area": 2117.0,
       "iscrowd": 0,
       "score": 0.3303,
-      "id": 263,
-      "image_id": 212
+      "id": 261,
+      "image_id": 210
     },
     {
       "category_id": 4,
@@ -19763,8 +19649,8 @@
       "area": 2741.0,
       "iscrowd": 0,
       "score": 0.4065,
-      "id": 264,
-      "image_id": 213
+      "id": 262,
+      "image_id": 211
     },
     {
       "category_id": 4,
@@ -19905,8 +19791,8 @@
       "area": 29242.0,
       "iscrowd": 0,
       "score": 0.3762,
-      "id": 265,
-      "image_id": 214
+      "id": 263,
+      "image_id": 212
     },
     {
       "category_id": 4,
@@ -19969,8 +19855,8 @@
       "area": 7235.0,
       "iscrowd": 0,
       "score": 0.4509,
-      "id": 266,
-      "image_id": 215
+      "id": 264,
+      "image_id": 213
     },
     {
       "category_id": 4,
@@ -20065,8 +19951,8 @@
       "area": 52532.0,
       "iscrowd": 0,
       "score": 0.3914,
-      "id": 267,
-      "image_id": 216
+      "id": 265,
+      "image_id": 214
     },
     {
       "category_id": 4,
@@ -20175,8 +20061,8 @@
       "area": 3874.1,
       "iscrowd": 0,
       "score": 1.0,
-      "id": 268,
-      "image_id": 217
+      "id": 266,
+      "image_id": 215
     },
     {
       "category_id": 4,
@@ -20243,8 +20129,8 @@
       "area": 2481.5,
       "iscrowd": 0,
       "score": 1.0,
-      "id": 269,
-      "image_id": 217
+      "id": 267,
+      "image_id": 215
     },
     {
       "category_id": 4,
@@ -20315,8 +20201,8 @@
       "area": 5011.0,
       "iscrowd": 0,
       "score": 0.368,
-      "id": 270,
-      "image_id": 218
+      "id": 268,
+      "image_id": 216
     },
     {
       "category_id": 4,
@@ -20371,8 +20257,8 @@
       "area": 15427.0,
       "iscrowd": 0,
       "score": 0.3566,
-      "id": 271,
-      "image_id": 219
+      "id": 269,
+      "image_id": 217
     },
     {
       "category_id": 4,
@@ -20427,8 +20313,8 @@
       "area": 10093.0,
       "iscrowd": 0,
       "score": 0.3003,
-      "id": 272,
-      "image_id": 220
+      "id": 270,
+      "image_id": 218
     },
     {
       "category_id": 4,
@@ -20483,8 +20369,8 @@
       "area": 2861.0,
       "iscrowd": 0,
       "score": 0.4137,
-      "id": 273,
-      "image_id": 221
+      "id": 271,
+      "image_id": 219
     },
     {
       "category_id": 4,
@@ -20531,8 +20417,8 @@
       "area": 637.0,
       "iscrowd": 0,
       "score": 0.3351,
-      "id": 274,
-      "image_id": 221
+      "id": 272,
+      "image_id": 219
     },
     {
       "category_id": 4,
@@ -20607,8 +20493,8 @@
       "area": 19351.0,
       "iscrowd": 0,
       "score": 0.348,
-      "id": 275,
-      "image_id": 222
+      "id": 273,
+      "image_id": 220
     },
     {
       "category_id": 4,
@@ -20715,8 +20601,8 @@
       "area": 16052.0,
       "iscrowd": 0,
       "score": 1.0,
-      "id": 276,
-      "image_id": 223
+      "id": 274,
+      "image_id": 221
     },
     {
       "category_id": 4,
@@ -20827,8 +20713,8 @@
       "area": 35712.5,
       "iscrowd": 0,
       "score": 1.0,
-      "id": 277,
-      "image_id": 224
+      "id": 275,
+      "image_id": 222
     },
     {
       "category_id": 4,
@@ -20863,8 +20749,8 @@
       "area": 43413.4,
       "iscrowd": 0,
       "score": 1.0,
-      "id": 278,
-      "image_id": 224
+      "id": 276,
+      "image_id": 222
     },
     {
       "category_id": 4,
@@ -20967,8 +20853,8 @@
       "area": 8905.0,
       "iscrowd": 0,
       "score": 0.2736,
-      "id": 279,
-      "image_id": 225
+      "id": 277,
+      "image_id": 223
     },
     {
       "category_id": 4,
@@ -21031,8 +20917,8 @@
       "area": 4178.0,
       "iscrowd": 0,
       "score": 0.3458,
-      "id": 280,
-      "image_id": 226
+      "id": 278,
+      "image_id": 224
     },
     {
       "category_id": 4,
@@ -21129,8 +21015,8 @@
       "area": 7163.0,
       "iscrowd": 0,
       "score": 1.0,
-      "id": 281,
-      "image_id": 227
+      "id": 279,
+      "image_id": 225
     },
     {
       "category_id": 4,
@@ -21203,8 +21089,8 @@
       "area": 4405.0,
       "iscrowd": 0,
       "score": 1.0,
-      "id": 282,
-      "image_id": 228
+      "id": 280,
+      "image_id": 226
     },
     {
       "category_id": 4,
@@ -21279,8 +21165,8 @@
       "area": 6347.0,
       "iscrowd": 0,
       "score": 0.3922,
-      "id": 283,
-      "image_id": 229
+      "id": 281,
+      "image_id": 227
     },
     {
       "category_id": 4,
@@ -21347,8 +21233,8 @@
       "area": 3210.0,
       "iscrowd": 0,
       "score": 1.0,
-      "id": 284,
-      "image_id": 230
+      "id": 282,
+      "image_id": 228
     },
     {
       "category_id": 4,
@@ -21399,8 +21285,8 @@
       "area": 6331.0,
       "iscrowd": 0,
       "score": 0.389,
-      "id": 285,
-      "image_id": 231
+      "id": 283,
+      "image_id": 229
     },
     {
       "category_id": 4,
@@ -21489,8 +21375,8 @@
       "area": 22026.5,
       "iscrowd": 0,
       "score": 1.0,
-      "id": 286,
-      "image_id": 232
+      "id": 284,
+      "image_id": 230
     },
     {
       "category_id": 4,
@@ -21571,8 +21457,8 @@
       "area": 12709.0,
       "iscrowd": 0,
       "score": 1.0,
-      "id": 287,
-      "image_id": 233
+      "id": 285,
+      "image_id": 231
     },
     {
       "category_id": 4,
@@ -21605,8 +21491,8 @@
       "area": 221147.0,
       "iscrowd": 0,
       "score": 0.5547,
-      "id": 288,
-      "image_id": 234
+      "id": 286,
+      "image_id": 232
     },
     {
       "category_id": 4,
@@ -21645,8 +21531,8 @@
       "area": 4981.0,
       "iscrowd": 0,
       "score": 0.2542,
-      "id": 289,
-      "image_id": 235
+      "id": 287,
+      "image_id": 233
     },
     {
       "category_id": 4,
@@ -21673,8 +21559,8 @@
       "area": 78767.0,
       "iscrowd": 0,
       "score": 0.4589,
-      "id": 290,
-      "image_id": 236
+      "id": 288,
+      "image_id": 234
     },
     {
       "category_id": 4,
@@ -21707,8 +21593,8 @@
       "area": 138145.0,
       "iscrowd": 0,
       "score": 0.3058,
-      "id": 291,
-      "image_id": 237
+      "id": 289,
+      "image_id": 235
     },
     {
       "category_id": 4,
@@ -21767,8 +21653,8 @@
       "area": 8310.0,
       "iscrowd": 0,
       "score": 0.319,
-      "id": 292,
-      "image_id": 238
+      "id": 290,
+      "image_id": 236
     },
     {
       "category_id": 4,
@@ -21847,8 +21733,8 @@
       "area": 45362.0,
       "iscrowd": 0,
       "score": 0.3086,
-      "id": 293,
-      "image_id": 238
+      "id": 291,
+      "image_id": 236
     },
     {
       "category_id": 4,
@@ -21895,8 +21781,8 @@
       "area": 2604.0,
       "iscrowd": 0,
       "score": 1.0,
-      "id": 294,
-      "image_id": 239
+      "id": 292,
+      "image_id": 237
     },
     {
       "category_id": 4,
@@ -21963,8 +21849,8 @@
       "area": 6015.0,
       "iscrowd": 0,
       "score": 0.3489,
-      "id": 295,
-      "image_id": 240
+      "id": 293,
+      "image_id": 238
     },
     {
       "category_id": 4,
@@ -22017,8 +21903,8 @@
       "area": 2275.0,
       "iscrowd": 0,
       "score": 0.3399,
-      "id": 296,
-      "image_id": 240
+      "id": 294,
+      "image_id": 238
     },
     {
       "category_id": 4,
@@ -22061,8 +21947,8 @@
       "area": 1329.0,
       "iscrowd": 0,
       "score": 0.2906,
-      "id": 297,
-      "image_id": 240
+      "id": 295,
+      "image_id": 238
     },
     {
       "category_id": 4,
@@ -22109,8 +21995,8 @@
       "area": 2861.0,
       "iscrowd": 0,
       "score": 0.3394,
-      "id": 298,
-      "image_id": 241
+      "id": 296,
+      "image_id": 239
     },
     {
       "category_id": 4,
@@ -22181,8 +22067,8 @@
       "area": 5010.0,
       "iscrowd": 0,
       "score": 0.325,
-      "id": 299,
-      "image_id": 241
+      "id": 297,
+      "image_id": 239
     },
     {
       "category_id": 4,
@@ -22231,8 +22117,8 @@
       "area": 4457.0,
       "iscrowd": 0,
       "score": 0.2979,
-      "id": 300,
-      "image_id": 241
+      "id": 298,
+      "image_id": 239
     },
     {
       "category_id": 4,
@@ -22305,8 +22191,8 @@
       "area": 5238.0,
       "iscrowd": 0,
       "score": 0.3116,
-      "id": 301,
-      "image_id": 242
+      "id": 299,
+      "image_id": 240
     },
     {
       "category_id": 4,
@@ -22359,8 +22245,8 @@
       "area": 2886.0,
       "iscrowd": 0,
       "score": 0.3798,
-      "id": 302,
-      "image_id": 243
+      "id": 300,
+      "image_id": 241
     },
     {
       "category_id": 4,
@@ -22435,8 +22321,8 @@
       "area": 4495.0,
       "iscrowd": 0,
       "score": 0.3943,
-      "id": 303,
-      "image_id": 244
+      "id": 301,
+      "image_id": 242
     },
     {
       "category_id": 4,
@@ -22523,8 +22409,8 @@
       "area": 22937.0,
       "iscrowd": 0,
       "score": 1.0,
-      "id": 304,
-      "image_id": 245
+      "id": 302,
+      "image_id": 243
     },
     {
       "category_id": 4,
@@ -22615,8 +22501,8 @@
       "area": 5571.0,
       "iscrowd": 0,
       "score": 1.0,
-      "id": 305,
-      "image_id": 246
+      "id": 303,
+      "image_id": 244
     },
     {
       "category_id": 4,
@@ -22719,8 +22605,8 @@
       "area": 6911.0,
       "iscrowd": 0,
       "score": 0.3192,
-      "id": 306,
-      "image_id": 247
+      "id": 304,
+      "image_id": 245
     },
     {
       "category_id": 4,
@@ -22791,8 +22677,8 @@
       "area": 1510.0,
       "iscrowd": 0,
       "score": 0.345,
-      "id": 307,
-      "image_id": 248
+      "id": 305,
+      "image_id": 246
     },
     {
       "category_id": 4,
@@ -22877,8 +22763,8 @@
       "area": 1807.0,
       "iscrowd": 0,
       "score": 0.3068,
-      "id": 308,
-      "image_id": 248
+      "id": 306,
+      "image_id": 246
     },
     {
       "category_id": 4,
@@ -22951,8 +22837,8 @@
       "area": 8277.0,
       "iscrowd": 0,
       "score": 0.3047,
-      "id": 309,
-      "image_id": 248
+      "id": 307,
+      "image_id": 246
     },
     {
       "category_id": 4,
@@ -23037,8 +22923,8 @@
       "area": 23543.0,
       "iscrowd": 0,
       "score": 1.0,
-      "id": 310,
-      "image_id": 249
+      "id": 308,
+      "image_id": 247
     },
     {
       "category_id": 4,
@@ -23195,8 +23081,8 @@
       "area": 32713.0,
       "iscrowd": 0,
       "score": 1.0,
-      "id": 311,
-      "image_id": 250
+      "id": 309,
+      "image_id": 248
     },
     {
       "category_id": 4,
@@ -23303,8 +23189,8 @@
       "area": 7800.0,
       "iscrowd": 0,
       "score": 1.0,
-      "id": 312,
-      "image_id": 251
+      "id": 310,
+      "image_id": 249
     },
     {
       "category_id": 4,
@@ -23355,8 +23241,8 @@
       "area": 934.0,
       "iscrowd": 0,
       "score": 0.2861,
-      "id": 313,
-      "image_id": 252
+      "id": 311,
+      "image_id": 250
     },
     {
       "category_id": 4,
@@ -23407,8 +23293,8 @@
       "area": 1172.0,
       "iscrowd": 0,
       "score": 0.2808,
-      "id": 314,
-      "image_id": 252
+      "id": 312,
+      "image_id": 250
     },
     {
       "category_id": 4,
@@ -23613,8 +23499,8 @@
       "area": 143799.0,
       "iscrowd": 0,
       "score": 0.359,
-      "id": 315,
-      "image_id": 253
+      "id": 313,
+      "image_id": 251
     },
     {
       "category_id": 4,
@@ -23689,8 +23575,8 @@
       "area": 1979.0,
       "iscrowd": 0,
       "score": 0.3552,
-      "id": 316,
-      "image_id": 254
+      "id": 314,
+      "image_id": 252
     },
     {
       "category_id": 4,
@@ -23731,8 +23617,8 @@
       "area": 834.0,
       "iscrowd": 0,
       "score": 0.3261,
-      "id": 317,
-      "image_id": 254
+      "id": 315,
+      "image_id": 252
     },
     {
       "category_id": 4,
@@ -23787,8 +23673,8 @@
       "area": 388.0,
       "iscrowd": 0,
       "score": 0.301,
-      "id": 318,
-      "image_id": 254
+      "id": 316,
+      "image_id": 252
     },
     {
       "category_id": 4,
@@ -23843,8 +23729,8 @@
       "area": 61346.0,
       "iscrowd": 0,
       "score": 0.5595,
-      "id": 319,
-      "image_id": 255
+      "id": 317,
+      "image_id": 253
     },
     {
       "category_id": 4,
@@ -23925,8 +23811,8 @@
       "area": 4794.0,
       "iscrowd": 0,
       "score": 0.3314,
-      "id": 320,
-      "image_id": 256
+      "id": 318,
+      "image_id": 254
     },
     {
       "category_id": 4,
@@ -23997,8 +23883,8 @@
       "area": 1858.0,
       "iscrowd": 0,
       "score": 0.2869,
-      "id": 321,
-      "image_id": 256
+      "id": 319,
+      "image_id": 254
     },
     {
       "category_id": 4,
@@ -24169,8 +24055,8 @@
       "area": 35527.0,
       "iscrowd": 0,
       "score": 0.2986,
-      "id": 322,
-      "image_id": 257
+      "id": 320,
+      "image_id": 255
     }
   ]
 }

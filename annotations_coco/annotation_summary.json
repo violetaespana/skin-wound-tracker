@@ -19,25 +19,25 @@
   ],
   "splits": {
     "train": {
-      "images_total": 1522,
-      "wound_images": 1172,
+      "images_total": 1507,
+      "wound_images": 1157,
       "normal_skin_images": 350,
-      "annotations_total": 1486,
+      "annotations_total": 1471,
       "images_per_class": {
-        "diabetic_foot_ulcer": 348,
+        "diabetic_foot_ulcer": 345,
         "pressure_ulcer": 216,
-        "venous_ulcer": 265,
-        "surgical_wound": 343,
+        "venous_ulcer": 262,
+        "surgical_wound": 334,
         "normal_skin": 350
       },
       "objects_per_class": {
-        "diabetic_foot_ulcer": 455,
+        "diabetic_foot_ulcer": 452,
         "pressure_ulcer": 272,
-        "venous_ulcer": 327,
-        "surgical_wound": 432
+        "venous_ulcer": 324,
+        "surgical_wound": 423
       },
       "tiers": {
-        "gdino_sam2": 961,
+        "gdino_sam2": 946,
         "audited_lab_v2": 75,
         "ground_truth_fuseg": 125,
         "audited_lab_v2_rescaled": 11,
@@ -45,25 +45,25 @@
       }
     },
     "val": {
-      "images_total": 332,
-      "wound_images": 257,
+      "images_total": 330,
+      "wound_images": 255,
       "normal_skin_images": 75,
-      "annotations_total": 322,
+      "annotations_total": 320,
       "images_per_class": {
         "diabetic_foot_ulcer": 77,
         "pressure_ulcer": 46,
-        "venous_ulcer": 58,
+        "venous_ulcer": 56,
         "surgical_wound": 76,
         "normal_skin": 75
       },
       "objects_per_class": {
         "diabetic_foot_ulcer": 104,
         "pressure_ulcer": 55,
-        "venous_ulcer": 64,
+        "venous_ulcer": 62,
         "surgical_wound": 99
       },
       "tiers": {
-        "gdino_sam2": 209,
+        "gdino_sam2": 207,
         "ground_truth_fuseg": 29,
         "audited_lab_v2": 15,
         "audited_lab_v2_rescaled": 4,
@@ -71,44 +71,67 @@
       }
     },
     "test": {
-      "images_total": 332,
-      "wound_images": 257,
+      "images_total": 327,
+      "wound_images": 252,
       "normal_skin_images": 75,
-      "annotations_total": 321,
+      "annotations_total": 316,
       "images_per_class": {
         "diabetic_foot_ulcer": 75,
-        "pressure_ulcer": 46,
+        "pressure_ulcer": 45,
         "venous_ulcer": 60,
-        "surgical_wound": 76,
+        "surgical_wound": 72,
         "normal_skin": 75
       },
       "objects_per_class": {
         "diabetic_foot_ulcer": 94,
-        "pressure_ulcer": 51,
+        "pressure_ulcer": 50,
         "venous_ulcer": 81,
-        "surgical_wound": 95
+        "surgical_wound": 91
       },
       "tiers": {
-        "gdino_sam2": 223,
+        "gdino_sam2": 219,
         "audited_lab_v2": 5,
         "ground_truth_fuseg": 26,
-        "audited_lab_v2_rescaled": 3,
+        "audited_lab_v2_rescaled": 2,
         "normal_skin_negative": 75
       }
     }
   },
-  "priority_review_count": 50,
+  "priority_review_count": 24,
   "elapsed_sec": 372.3,
   "post_audit_cleanup": {
     "dropped_corrupt_or_censored_uids": [
+      "diabetic_foot_ulcer__00000",
+      "diabetic_foot_ulcer__00244",
+      "diabetic_foot_ulcer__00251",
+      "pressure_ulcer__01213",
+      "surgical_wound__00125",
+      "surgical_wound__00608",
+      "surgical_wound__00828",
+      "surgical_wound__01026",
+      "surgical_wound__01344",
       "surgical_wound__01389",
       "surgical_wound__01415",
+      "surgical_wound__01599",
       "surgical_wound__01638",
+      "surgical_wound__01675",
+      "surgical_wound__01683",
+      "surgical_wound__01714",
       "surgical_wound__01753",
       "surgical_wound__01784",
-      "venous_ulcer__00897"
+      "surgical_wound__01788",
+      "surgical_wound__01797",
+      "surgical_wound__01911",
+      "surgical_wound__01933",
+      "venous_ulcer__00143",
+      "venous_ulcer__00148",
+      "venous_ulcer__00647",
+      "venous_ulcer__00897",
+      "venous_ulcer__00999",
+      "venous_ulcer__01017"
     ],
-    "dropped_count": 6,
+    "dropped_count": 28,
+    "removed_in_top25_pass": 22,
     "upgraded_to_audited_lab_v2_rescaled": 18
   }
 }
