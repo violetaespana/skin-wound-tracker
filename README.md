@@ -28,13 +28,17 @@ Todas las fuentes descargadas corresponden a fotografía clínica hospitalaria r
 
 ---
 
-## 3. Estado Actual de Auditoría y Manifiestos
+## 3. Dataset Auditado Incluido en el Repositorio (`1,130` imágenes)
 
-Los datos pesados (`raw_downloads/`, `dataset_unified/`, `dataset_segmentation/`) están excluidos en `.gitignore` y se reproducen con `scripts/download_and_integrate.py`. En este repositorio se incluyen los manifiestos auditados y evidencias visuales:
+El dataset depurado tras auditoría técnica y revisión visual 1 a 1 del 100 % de las imágenes se incluye **directamente en el repositorio** (`dataset_unified/` + `annotations_coco/` + `metadata/manifest_balanced.csv`), listo para clonar y entrenar sin descargas externas:
 
-- **Pool único desduplicado (`metadata/manifest_full.csv`):** `5,695` imágenes clínicas únicas (`diabetic_foot_ulcer=1,250`, `pressure_ulcer=308`, `venous_ulcer=384`, `surgical_wound=910`, `normal_skin=2,843`).
-- **Muestra balanceada de referencia (`metadata/manifest_balanced.csv`):** `2,192` imágenes (`train=1,528`, `val=332`, `test=332`) con **0 solapamiento de hashes y 0 fuga por paciente** ([`metadata/deduplication_report.json`](metadata/deduplication_report.json)).
-- **Segmentación (`metadata/manifest_segmentation.csv`):** `1,586` pares imagen + máscara binaria (`FUSeg=986`, `Mendeley=600`).
+- **Dataset final auditado (`dataset_unified/` y `metadata/manifest_balanced.csv`):** `1,130` fotografías clínicas de alta pureza (`train=781`, `val=165`, `test=184`), con **0 solapamiento de hashes y 0 fuga por paciente**:
+  - `diabetic_foot_ulcer`: `332` (`234 / 43 / 55`)
+  - `pressure_ulcer`: `154` (`108 / 20 / 26`)
+  - `venous_ulcer`: `152` (`104 / 25 / 23`)
+  - `surgical_wound`: `124` (`80 / 22 / 22`)
+  - `normal_skin` *(clase negativa / piel sana)*: `368` (`255 / 55 / 58`)
+- **Cajas y polígonos COCO (`annotations_coco/`):** `train_anotaciones.json`, `val_anotaciones.json` y `test_anotaciones.json` con `856` instancias validadas (`bbox` + `segmentation` poligonal) sobre las 4 clases de heridas, más hojas de verificación en `annotations_coco/auditoria_visual/`.
 
 ---
 
@@ -42,20 +46,21 @@ Los datos pesados (`raw_downloads/`, `dataset_unified/`, `dataset_segmentation/`
 
 ```text
 skin-wound-tracker/
+├── dataset_unified/              # 1,130 imágenes clínicas depuradas (train / val / test × 5 clases)
+├── annotations_coco/             # JSON COCO (bbox + polígonos) por split + hojas de auditoría visual
 ├── docs/
 │   └── PIPELINE.md               # Diagrama de bloques (01–05), anatomía y 5 preguntas encadenadas
 ├── scripts/
-│   ├── download_and_integrate.py # Descarga reproducible, auditoría SHA-256/dHash y splits por paciente
-│   └── wound_dataset.py          # Datasets y DataLoaders en PyTorch (clasificación + segmentación)
+│   ├── annotate_coco_4classes.py # Pipeline Grounding DINO + SAM 2.1 + FUSeg GT para COCO 4 clases
+│   ├── download_and_integrate.py # Integración reproducible de fuentes crudas y auditoría SHA-256/dHash
+│   └── wound_dataset.py          # Datasets y DataLoaders en PyTorch
 ├── metadata/
 │   ├── deduplication_report.json # Auditoría de desduplicación y cero data leakage
-│   ├── manifest_full.csv         # Pool completo desduplicado (5,695 imágenes)
-│   ├── manifest_balanced.csv     # Subconjunto balanceado de referencia (2,192 imágenes)
-│   └── manifest_segmentation.csv # 1,586 pares imagen + máscara binaria
-├── figures/
-│   ├── sample_grid_5_classes.png # Cuadrícula 5x5 verificada de fotografía clínica real
-│   ├── class_distribution.png    # Distribución por clase, fuente y partición
-│   └── segmentation_samples.png  # Ejemplos de máscaras binarias y área calculada
+│   ├── manifest_balanced.csv     # Manifiesto sincronizado con las 1,130 imágenes limpias
+│   ├── manifest_full.csv         # Pool histórico inicial escaneado
+│   └── manifest_segmentation.csv # Referencia de máscaras binarias FUSeg / Mendeley
+├── figures/                      # Figuras exploratorias del dataset
+├── skin_wound_tracker.ipynb      # Notebook principal del proyecto
 └── README.md
 ```
 

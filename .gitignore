@@ -222,10 +222,9 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# Datasets, raw archives, and model checkpoints (reproducible via scripts/)
+# Raw archives, auxiliary binary masks, and model checkpoints
 raw_downloads
 raw_datasets
-dataset_unified
 dataset_segmentation
 *.zip
 *.tar.gz
