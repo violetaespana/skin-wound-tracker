@@ -5,11 +5,11 @@
   "imagen": "venous_ulcer__00961.jpg",
   "has_wound": true,
   "clase_pred": "venous_ulcer",
-  "confianza": 0.7799,
+  "confianza": 0.9852,
   "requiere_revision_humana": false,
-  "area_px": 5993,
-  "area_pct": 9.14,
-  "delta_area_pct": -70.4,
+  "area_px": 6024,
+  "area_pct": 9.19,
+  "delta_area_pct": -51.1,
   "tejidos": {
     "granulacion_pct": 100.0,
     "esfacelo_pct": 0.0,
@@ -18,5 +18,5 @@
     "exudado_nivel": "Bajo"
   },
   "semaforo": "VERDE",
-  "recomendacion": "EVOLUCIÓN FAVORABLE: reducción de área de 70.4 % respecto a la visita previa."
+  "recomendacion": "EVOLUCIÓN FAVORABLE: reducción de área de 51.1 % respecto a la visita previa."
 }

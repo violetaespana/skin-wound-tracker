@@ -2,21 +2,21 @@
   "paciente_id": "PAC-001",
   "visita_num": 3,
   "fecha": "2026-04-29",
-  "imagen": "venous_ulcer__00802.jpg",
+  "imagen": "venous_ulcer__00721.jpg",
   "has_wound": true,
-  "clase_pred": "diabetic_foot_ulcer",
-  "confianza": 0.6784,
-  "requiere_revision_humana": true,
-  "area_px": 6986,
-  "area_pct": 10.66,
-  "delta_area_pct": 16.6,
+  "clase_pred": "venous_ulcer",
+  "confianza": 0.8812,
+  "requiere_revision_humana": false,
+  "area_px": 6662,
+  "area_pct": 10.17,
+  "delta_area_pct": 10.7,
   "tejidos": {
-    "granulacion_pct": 95.1,
-    "esfacelo_pct": 4.6,
-    "necrosis_pct": 0.2,
-    "inflamacion_perilesional": "Alta",
+    "granulacion_pct": 96.9,
+    "esfacelo_pct": 3.1,
+    "necrosis_pct": 0.0,
+    "inflamacion_perilesional": "Moderada",
     "exudado_nivel": "Moderado"
   },
   "semaforo": "ROJO",
-  "recomendacion": "ALERTA CLÍNICA: aumento de área (+16.6 %). Derivar a valoración médica/enfermería especializada. [Confianza 67.8 % < 70 %: requiere validación humana]."
+  "recomendacion": "ALERTA CLÍNICA: aumento de área (+10.7 %). Derivar a valoración médica/enfermería especializada."
 }
