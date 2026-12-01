@@ -1,0 +1,22 @@
+{
+  "paciente_id": "PAC-001",
+  "visita_num": 2,
+  "fecha": "2026-04-15",
+  "imagen": "venous_ulcer__00782.jpg",
+  "has_wound": true,
+  "clase_pred": "venous_ulcer",
+  "confianza": 0.8664,
+  "requiere_revision_humana": false,
+  "area_px": 5168,
+  "area_pct": 7.89,
+  "delta_area_pct": -82.8,
+  "tejidos": {
+    "granulacion_pct": 42.4,
+    "esfacelo_pct": 0.0,
+    "necrosis_pct": 57.6,
+    "inflamacion_perilesional": "Moderada",
+    "exudado_nivel": "Bajo"
+  },
+  "semaforo": "ROJO",
+  "recomendacion": "ALERTA CLÍNICA: necrosis relevante (57.6 %). Derivar a valoración médica/enfermería especializada."
+}

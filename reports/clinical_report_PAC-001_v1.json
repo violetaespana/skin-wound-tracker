@@ -1,0 +1,22 @@
+{
+  "paciente_id": "PAC-001",
+  "visita_num": 1,
+  "fecha": "2026-04-01",
+  "imagen": "venous_ulcer__01014.jpg",
+  "has_wound": true,
+  "clase_pred": "venous_ulcer",
+  "confianza": 0.7545,
+  "requiere_revision_humana": false,
+  "area_px": 29981,
+  "area_pct": 45.75,
+  "delta_area_pct": null,
+  "tejidos": {
+    "granulacion_pct": 80.4,
+    "esfacelo_pct": 19.3,
+    "necrosis_pct": 0.3,
+    "inflamacion_perilesional": "Alta",
+    "exudado_nivel": "Alto"
+  },
+  "semaforo": "VERDE",
+  "recomendacion": "Visita inicial registrada como línea base para seguimiento longitudinal."
+}

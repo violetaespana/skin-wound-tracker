@@ -1,0 +1,22 @@
+{
+  "paciente_id": "PAC-001",
+  "visita_num": 3,
+  "fecha": "2026-04-29",
+  "imagen": "venous_ulcer__01004.jpg",
+  "has_wound": true,
+  "clase_pred": "venous_ulcer",
+  "confianza": 0.986,
+  "requiere_revision_humana": false,
+  "area_px": 5265,
+  "area_pct": 8.03,
+  "delta_area_pct": 1.8,
+  "tejidos": {
+    "granulacion_pct": 86.0,
+    "esfacelo_pct": 0.0,
+    "necrosis_pct": 14.0,
+    "inflamacion_perilesional": "Baja",
+    "exudado_nivel": "Bajo"
+  },
+  "semaforo": "ROJO",
+  "recomendacion": "ALERTA CLÍNICA: aumento de área (+1.8 %). Derivar a valoración médica/enfermería especializada."
+}

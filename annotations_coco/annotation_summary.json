@@ -37,10 +37,8 @@
         "surgical_wound": 82
       },
       "tiers": {
-        "gdino_sam2": 345,
-        "audited_lab_v2": 52,
+        "anotacion_manual": 402,
         "ground_truth_fuseg": 124,
-        "audited_lab_v2_rescaled": 5,
         "normal_skin_negative": 255
       }
     },
@@ -63,10 +61,8 @@
         "surgical_wound": 22
       },
       "tiers": {
-        "gdino_sam2": 72,
+        "anotacion_manual": 81,
         "ground_truth_fuseg": 29,
-        "audited_lab_v2": 8,
-        "audited_lab_v2_rescaled": 1,
         "normal_skin_negative": 55
       }
     },
@@ -89,10 +85,8 @@
         "surgical_wound": 22
       },
       "tiers": {
-        "gdino_sam2": 94,
-        "audited_lab_v2": 5,
+        "anotacion_manual": 100,
         "ground_truth_fuseg": 26,
-        "audited_lab_v2_rescaled": 1,
         "normal_skin_negative": 58
       }
     }
