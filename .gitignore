@@ -233,3 +233,8 @@ dataset_segmentation
 *.ckpt
 *.onnx
 annotations_coco/_cache_*.json
+
+# Particiones generadas dinámicamente por Fase 2 del notebook
+dataset_split/
+annotations_coco_split/
+models_balanced_aug/
