@@ -1,0 +1,22 @@
+{
+  "paciente_id": "PAC-002",
+  "visita_num": 1,
+  "fecha": "2026-04-29",
+  "imagen": "normal_skin__02965.jpg",
+  "has_wound": false,
+  "clase_pred": "normal_skin",
+  "confianza": 0.9975,
+  "requiere_revision_humana": false,
+  "area_px": 0,
+  "area_pct": 0.0,
+  "delta_area_pct": null,
+  "tejidos": {
+    "granulacion_pct": 0.0,
+    "esfacelo_pct": 0.0,
+    "necrosis_pct": 0.0,
+    "inflamacion_perilesional": "No aplica",
+    "exudado_nivel": "No aplica"
+  },
+  "semaforo": "VERDE",
+  "recomendacion": "Piel sana detectada. Sin herida activa; se omite segmentación. Mantener cuidados preventivos."
+}

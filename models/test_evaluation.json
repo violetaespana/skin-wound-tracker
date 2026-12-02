@@ -1,0 +1,95 @@
+{
+  "clasificacion_test": {
+    "efficientnet_b0": {
+      "arch": "efficientnet_b0",
+      "acc_test": 0.9315,
+      "macro_f1_test": 0.9026,
+      "weighted_f1_test": 0.9301,
+      "macro_prec_test": 0.9215,
+      "macro_rec_test": 0.8901,
+      "ms_por_img": 4.26
+    },
+    "densenet121": {
+      "arch": "densenet121",
+      "acc_test": 0.9521,
+      "macro_f1_test": 0.937,
+      "weighted_f1_test": 0.9523,
+      "macro_prec_test": 0.945,
+      "macro_rec_test": 0.9342,
+      "ms_por_img": 5.5
+    },
+    "resnet34": {
+      "arch": "resnet34",
+      "acc_test": 0.9384,
+      "macro_f1_test": 0.9185,
+      "weighted_f1_test": 0.9373,
+      "macro_prec_test": 0.9404,
+      "macro_rec_test": 0.9078,
+      "ms_por_img": 3.75
+    },
+    "mobilenet_v3_large": {
+      "arch": "mobilenet_v3_large",
+      "acc_test": 0.9384,
+      "macro_f1_test": 0.9139,
+      "weighted_f1_test": 0.937,
+      "macro_prec_test": 0.9328,
+      "macro_rec_test": 0.9015,
+      "ms_por_img": 3.47
+    },
+    "resnet50": {
+      "arch": "resnet50",
+      "acc_test": 0.9315,
+      "macro_f1_test": 0.8974,
+      "weighted_f1_test": 0.9295,
+      "macro_prec_test": 0.9169,
+      "macro_rec_test": 0.8883,
+      "ms_por_img": 4.46
+    },
+    "efficientnet_v2_s": {
+      "arch": "efficientnet_v2_s",
+      "acc_test": 0.9589,
+      "macro_f1_test": 0.9395,
+      "weighted_f1_test": 0.9587,
+      "macro_prec_test": 0.9405,
+      "macro_rec_test": 0.9392,
+      "ms_por_img": 4.97
+    },
+    "convnext_tiny": {
+      "arch": "convnext_tiny",
+      "acc_test": 0.9658,
+      "macro_f1_test": 0.9531,
+      "weighted_f1_test": 0.9657,
+      "macro_prec_test": 0.9544,
+      "macro_rec_test": 0.9523,
+      "ms_por_img": 5.23
+    }
+  },
+  "ganador_clasificacion": "efficientnet_b0",
+  "segmentacion_test": {
+    "n_heridas": 91,
+    "dice_medio": 0.8376,
+    "iou_medio": 0.7494,
+    "mae_area_pct": 1.1984,
+    "ms_por_img": 16.28,
+    "por_clase": {
+      "diabetic_foot_ulcer": {
+        "n": 50,
+        "dice": 0.8257,
+        "iou": 0.7329,
+        "mae_area_pct": 1.0324
+      },
+      "surgical_wound": {
+        "n": 19,
+        "dice": 0.7885,
+        "iou": 0.6798,
+        "mae_area_pct": 1.9411
+      },
+      "venous_ulcer": {
+        "n": 22,
+        "dice": 0.9071,
+        "iou": 0.8471,
+        "mae_area_pct": 0.9341
+      }
+    }
+  }
+}
