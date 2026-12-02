@@ -96,3 +96,6 @@ skin-wound-tracker/
 ├── skin_wound_tracker.ipynb      # Notebook principal ejecutado (Fases 1–6 + Discusión y Conclusiones)
 └── README.md
 ```
+## 5. Video Presentación del proyecto
+
+https://youtu.be/vXwHKxEEwfw?si=zFoAh_pVScxuC5IJ
