@@ -98,4 +98,4 @@ skin-wound-tracker/
 ```
 ## 5. Video Presentación del proyecto
 
-https://youtu.be/vXwHKxEEwfw?si=zFoAh_pVScxuC5IJ
+Este link te redirige al video presentación del proyecto: https://youtu.be/vXwHKxEEwfw?si=zFoAh_pVScxuC5IJ
